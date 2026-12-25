@@ -1,0 +1,1395 @@
+[
+  {
+    "Prefab": "st_armor/abrams.prefab",
+    "Title": "M1A1 Abrams [ST BASE]",
+    "Description": "M256 / Canister | E - enter / WASD - drive / Space - brake / Mouse - aim / LMB - cannon / RMB - optics / F - shell (default) / 1-3 - seats | Adapted from Tank Abrams by cosenkokir (https://sketchfab.com/cosenkokir) CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ https://sketchfab.com/3d-models/tank-abrams-cfd597aef24e4d96bd262a6f83f2e25b",
+    "Category": "Satellite Fire Support/Transport/Tanks",
+    "IncludeCode": true,
+    "Developer": false,
+    "__references": [],
+    "__version": 0
+  },
+  {
+    "RootObject": {
+      "__guid": "c1b72ede-b607-4b29-b09e-629d80dcd45b",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "M1A1 Abrams",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "st_armor",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.Prop",
+          "__guid": "ca19a49f-52cf-48f1-8088-5b423c5be8d3",
+          "__enabled": true,
+          "Flags": 0,
+          "Health": 1000000000.0,
+          "Model": null,
+          "IsStatic": false,
+          "StartAsleep": false
+        },
+        {
+          "__type": "Sandbox.Rigidbody",
+          "__guid": "b2bc1e69-9ba1-4c09-9ff7-f83cab8bd3b1",
+          "__enabled": true,
+          "Flags": 0,
+          "Gravity": true,
+          "MotionEnabled": true,
+          "EnableImpactDamage": false,
+          "MassOverride": 8500,
+          "Friction": 0.075
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "6ac226af-f285-4401-9120-5683efec680d",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,4",
+          "Scale": "285.152,138.38,44",
+          "Friction": 1e-05
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "f96ae42a-49c4-400a-9c76-ec7d1fa2c4e1",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,-56.8919,-22",
+          "Scale": "212.8,24.8333,28",
+          "Friction": 1e-05
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "ed027948-cdaf-48e1-a31f-b6246a90244f",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,56.8919,-22",
+          "Scale": "212.8,24.8333,28",
+          "Friction": 1e-05
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "651e166e-713a-4d3e-b566-c51358c94d96",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,39",
+          "Scale": "118,91,32",
+          "Friction": 1e-05
+        },
+        {
+          "__type": "StTrackedVehicle",
+          "__guid": "34eb435e-020c-48b4-80f8-26460f360c0b",
+          "__enabled": true,
+          "Flags": 0,
+          "AllowWeapons": false,
+          "SitPose": 0,
+          "Traverse": {
+            "_type": "gameobject",
+            "go": "8eeb8fce-bf4f-445f-a757-ecca658a7627"
+          },
+          "Cradle": {
+            "_type": "gameobject",
+            "go": "ae5a5d9e-316b-4a4b-bd95-0ebcb5458267"
+          },
+          "Barrel": {
+            "_type": "gameobject",
+            "go": "cc557214-0f53-4864-b924-00fb10d65fbe"
+          },
+          "Muzzle": "157,0,0",
+          "SeatPosition": {
+            "_type": "gameobject",
+            "go": "3736db0a-5ddc-4012-a05e-e693752e920a"
+          },
+          "EyePosition": {
+            "_type": "gameobject",
+            "go": "5675c7b0-47b7-489a-bc7c-0e18f440cc70"
+          },
+          "ExitPoints": [
+            {
+              "_type": "gameobject",
+              "go": "26016b3d-d0fc-46de-a5f2-92c8e71f60d8"
+            },
+            {
+              "_type": "gameobject",
+              "go": "6de1835c-0d68-4977-8cd4-b6c8f7981731"
+            }
+          ],
+          "TooltipTitle": "M1A1 Abrams",
+          "TooltipDescription": "Drive / M256",
+          "TooltipIcon": "shield",
+          "RoadSpeed": 68,
+          "Rpm": 9,
+          "Caliber": 120,
+          "ShellSpeed": 1250,
+          "Integrity": 1620,
+          "Slew": 37,
+          "Depression": 9,
+          "Elevation": 20,
+          "Steering": 26,
+          "Arc": 180,
+          "Wheels": [
+            {
+              "_type": "gameobject",
+              "go": "2bf4d760-1b35-422a-b9c0-dd0ef0fcd494"
+            },
+            {
+              "_type": "gameobject",
+              "go": "ce335024-dc1d-4fd7-896f-c83428987f5c"
+            },
+            {
+              "_type": "gameobject",
+              "go": "07a67d6f-a06a-456f-83c3-6be5a7e18a83"
+            },
+            {
+              "_type": "gameobject",
+              "go": "8c9e3ac3-6740-488c-aa96-3510d1bc1798"
+            },
+            {
+              "_type": "gameobject",
+              "go": "7a683c42-59ea-46c4-832f-ea1e663ceada"
+            },
+            {
+              "_type": "gameobject",
+              "go": "8ca8476c-e773-4988-b920-a33306eae9f4"
+            },
+            {
+              "_type": "gameobject",
+              "go": "c889bcc9-e7ec-4f02-ba02-abe88f18c9e4"
+            },
+            {
+              "_type": "gameobject",
+              "go": "c3c6ade5-7843-4b22-a3b0-7b120471e58e"
+            },
+            {
+              "_type": "gameobject",
+              "go": "9cb42d35-bc55-40dc-8572-53bedb77a20c"
+            },
+            {
+              "_type": "gameobject",
+              "go": "7f230dea-2c02-42e0-a072-da2967f7b1ef"
+            },
+            {
+              "_type": "gameobject",
+              "go": "c8b268bd-83d3-4cea-94df-98c1c969530c"
+            },
+            {
+              "_type": "gameobject",
+              "go": "e13f2ca2-3e3d-4f05-9538-2067eee86387"
+            },
+            {
+              "_type": "gameobject",
+              "go": "de30ec2b-8d3c-4bf9-8e2e-32318e900203"
+            },
+            {
+              "_type": "gameobject",
+              "go": "1fcc49d6-885c-4cf5-9542-e0897f576f3c"
+            },
+            {
+              "_type": "gameobject",
+              "go": "3d890b70-f803-4d2b-8a3c-426eb29c1cd5"
+            },
+            {
+              "_type": "gameobject",
+              "go": "1dd079dc-6495-4766-b197-2839ff5f2a03"
+            },
+            {
+              "_type": "gameobject",
+              "go": "9983c8dc-908a-45ba-bdc8-f4e3050662b5"
+            },
+            {
+              "_type": "gameobject",
+              "go": "792a15b5-0ade-49ee-9787-a9ab324f57ce"
+            }
+          ],
+          "Radii": [
+            12.617,
+            12.617,
+            11.912,
+            11.912,
+            11.912,
+            11.912,
+            11.912,
+            11.912,
+            11.912,
+            11.912,
+            11.912,
+            11.912,
+            11.912,
+            11.912,
+            11.912,
+            11.912,
+            9.983,
+            9.983
+          ],
+          "Belts": {
+            "_type": "gameobject",
+            "go": "33af4781-2d90-461a-a2f8-7075f0b93eec"
+          },
+          "BurnedHull": "st_armor/abrams/wreck.vmdl",
+          "TurretBase": "st_armor/abrams/basket.vmdl",
+          "Shoe": "st_armor/abrams/shoe.vmdl",
+          "PitchLength": 7.643614768981934,
+          "Gauge": 56.891868591308594,
+          "Route": [
+            "-90.0908,0,-34.9881",
+            "-97.2943,0,-33.1197",
+            "-104.342,0,-30.3286",
+            "-111.445,0,-27.5071",
+            "-118.531,0,-24.6926",
+            "-125.34,0,-21.7063",
+            "-130.495,0,-16.9277",
+            "-132.518,0,-10.2555",
+            "-130.68,0,-3.639",
+            "-125.161,0,0.6277",
+            "-117.968,0,1.8229",
+            "-110.41,0,1.8157",
+            "-102.766,0,1.812",
+            "-95.1228,0,1.8083",
+            "-87.4792,0,1.8046",
+            "-79.8356,0,1.801",
+            "-72.1919,0,1.7973",
+            "-64.5483,0,1.7936",
+            "-56.9047,0,1.79",
+            "-49.2611,0,1.7863",
+            "-41.6175,0,1.7826",
+            "-33.9739,0,1.7789",
+            "-26.3302,0,1.7753",
+            "-18.6866,0,1.7716",
+            "-11.043,0,1.7679",
+            "-3.3994,0,1.7642",
+            "4.2442,0,1.7606",
+            "11.8878,0,1.7569",
+            "19.5314,0,1.7532",
+            "27.1751,0,1.7495",
+            "34.8187,0,1.7459",
+            "42.4623,0,1.7422",
+            "50.1059,0,1.7385",
+            "57.7495,0,1.7349",
+            "65.3931,0,1.7312",
+            "73.0367,0,1.7275",
+            "80.6804,0,1.7238",
+            "88.324,0,1.7202",
+            "95.9676,0,1.7165",
+            "103.611,0,1.7128",
+            "111.255,0,1.7091",
+            "118.861,0,1.7062",
+            "126.237,0,1.184",
+            "132.188,0,-1.8101",
+            "134.621,0,-7.9081",
+            "132.744,0,-14.3503",
+            "127.436,0,-19.1435",
+            "120.815,0,-22.6132",
+            "113.883,0,-25.7619",
+            "106.923,0,-28.923",
+            "100.009,0,-32.0649",
+            "92.9633,0,-34.49",
+            "85.5496,0,-34.9806",
+            "77.9401,0,-34.98",
+            "70.2965,0,-34.98",
+            "62.6529,0,-34.98",
+            "55.0093,0,-34.98",
+            "47.3657,0,-34.98",
+            "39.722,0,-34.98",
+            "32.0784,0,-34.98",
+            "24.4348,0,-34.98",
+            "16.7912,0,-34.98",
+            "9.1476,0,-34.98",
+            "1.504,0,-34.98",
+            "-6.1396,0,-34.98",
+            "-13.7832,0,-34.98",
+            "-21.4269,0,-34.98",
+            "-29.0705,0,-34.98",
+            "-36.7141,0,-34.98",
+            "-44.3577,0,-34.98",
+            "-52.0013,0,-34.98",
+            "-59.6449,0,-34.98",
+            "-67.2885,0,-34.98",
+            "-74.9322,0,-34.98",
+            "-82.5758,0,-34.98"
+          ],
+          "WeaponSet": 1
+        }
+      ],
+      "Children": [
+        {
+          "__guid": "8dbd060f-3906-4eee-9921-f0a2b48c622a",
+          "__version": 2,
+          "Name": "Hull",
+          "Flags": 0,
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "fc725c4f-b658-4a3e-aa1c-f694b0fa459c",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/body.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "33af4781-2d90-461a-a2f8-7075f0b93eec",
+          "__version": 2,
+          "Name": "Belts",
+          "Flags": 0,
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "7ef15945-c9f1-448a-8b46-9c8a7e247571",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/tracks.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "8eeb8fce-bf4f-445f-a757-ecca658a7627",
+          "__version": 2,
+          "Name": "Traverse",
+          "Flags": 0,
+          "Position": "0,0,24",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "1273da5e-373b-443a-be98-2c755849b3a4",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/turret.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": [
+            {
+              "__guid": "ae5a5d9e-316b-4a4b-bd95-0ebcb5458267",
+              "__version": 2,
+              "Name": "Cradle",
+              "Flags": 0,
+              "Position": "78,1.54,10.76",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": [
+                {
+                  "__guid": "cc557214-0f53-4864-b924-00fb10d65fbe",
+                  "__version": 2,
+                  "Name": "Barrel",
+                  "Flags": 0,
+                  "Position": "0,0,0",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "d302a04c-5a36-4173-a4ed-32aa8607c8e6",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "st_armor/abrams/gun.vmdl",
+                      "Tint": "1,1,1,1",
+                      "BodyGroups": 18446744073709551615
+                    }
+                  ],
+                  "Children": []
+                }
+              ]
+            },
+            {
+              "__guid": "05b5e0f9-9c23-4cda-809f-d5f7846b575e",
+              "__version": 2,
+              "Name": "Cupola",
+              "Flags": 0,
+              "Position": "17,26,43",
+              "Rotation": "0,0,0,1",
+              "Scale": "0.94,0.94,0.94",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": [
+                {
+                  "__guid": "40104787-afe9-4077-b9dd-37da4698eb8c",
+                  "__version": 2,
+                  "Name": "Roof m2/gun_body",
+                  "Flags": 0,
+                  "Position": "0,0,0",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "5efe8072-1503-4a19-a517-87a2c6bcfc5c",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "models/satellite_support/ground/m2/gun_body.vmdl",
+                      "Tint": "1,1,1,1",
+                      "BodyGroups": 18446744073709551615
+                    }
+                  ],
+                  "Children": []
+                },
+                {
+                  "__guid": "e4aa4f26-0755-407d-b00e-30e6ca54ec5f",
+                  "__version": 2,
+                  "Name": "Roof m2/gun_ammo",
+                  "Flags": 0,
+                  "Position": "0,0,0",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "ae697265-4e34-45ed-aabd-50dc14cb134a",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "models/satellite_support/ground/m2/gun_ammo.vmdl",
+                      "Tint": "1,1,1,1",
+                      "BodyGroups": 18446744073709551615
+                    }
+                  ],
+                  "Children": []
+                },
+                {
+                  "__guid": "90a26425-5a03-417b-b73f-123acef44963",
+                  "__version": 2,
+                  "Name": "Roof m2/bolt_slide",
+                  "Flags": 0,
+                  "Position": "0,0,0",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "1e35a2d7-5cee-4822-b563-9d42c29f01f1",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "models/satellite_support/ground/m2/bolt_slide.vmdl",
+                      "Tint": "1,1,1,1",
+                      "BodyGroups": 18446744073709551615
+                    }
+                  ],
+                  "Children": []
+                }
+              ]
+            },
+            {
+              "__guid": "105cbaf9-44ed-4b48-a2bc-87d105db25e4",
+              "__version": 2,
+              "Name": "Turret dress",
+              "Flags": 0,
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "0cf90147-3ffd-4d36-b403-80d841f5229b",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Model": "st_armor/abrams/top.vmdl",
+                  "Tint": "1,1,1,1",
+                  "BodyGroups": 18446744073709551615
+                }
+              ],
+              "Children": []
+            }
+          ]
+        },
+        {
+          "__guid": "3736db0a-5ddc-4012-a05e-e693752e920a",
+          "__version": 2,
+          "Name": "Operator",
+          "Flags": 0,
+          "Position": "4,0,-21",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": []
+        },
+        {
+          "__guid": "5675c7b0-47b7-489a-bc7c-0e18f440cc70",
+          "__version": 2,
+          "Name": "Eye",
+          "Flags": 0,
+          "Position": "0,0,85",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": []
+        },
+        {
+          "__guid": "26016b3d-d0fc-46de-a5f2-92c8e71f60d8",
+          "__version": 2,
+          "Name": "Exit-1",
+          "Flags": 0,
+          "Position": "0,-116,-31",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": []
+        },
+        {
+          "__guid": "6de1835c-0d68-4977-8cd4-b6c8f7981731",
+          "__version": 2,
+          "Name": "Exit1",
+          "Flags": 0,
+          "Position": "0,116,-31",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": []
+        },
+        {
+          "__guid": "c1fd9947-9f80-4f88-8daf-98557bec1571",
+          "__version": 2,
+          "Name": "Crew 2",
+          "Flags": 0,
+          "Position": "-25,21,-24",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "StTrackedSeat",
+              "__guid": "dd2a78dd-8fa2-4198-a89b-c919f02e6f0c",
+              "__enabled": true,
+              "Flags": 0,
+              "Number": 2,
+              "SeatPosition": {
+                "_type": "gameobject",
+                "go": "f2a7414a-72cf-4351-ad0a-69c188a92464"
+              },
+              "EyePosition": {
+                "_type": "gameobject",
+                "go": "cc5247ef-c6b5-4b28-a95b-9a9e14a00083"
+              },
+              "ExitPoints": [
+                {
+                  "_type": "gameobject",
+                  "go": "26016b3d-d0fc-46de-a5f2-92c8e71f60d8"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "6de1835c-0d68-4977-8cd4-b6c8f7981731"
+                }
+              ],
+              "AllowWeapons": false,
+              "SitPose": 0,
+              "TooltipTitle": "M1A1 Abrams",
+              "TooltipDescription": "Machine gun",
+              "YawRange": "-180,180",
+              "PitchRange": "-75,70"
+            },
+            {
+              "__type": "SatelliteCrewGun",
+              "__guid": "84dcc32e-4d24-4f2f-8559-e7adf10293d4",
+              "__enabled": true,
+              "Flags": 0,
+              "Vehicle": {
+                "_type": "gameobject",
+                "go": "c1b72ede-b607-4b29-b09e-629d80dcd45b"
+              },
+              "Mount": "17,26,67",
+              "Arc": 180,
+              "Armor": true,
+              "RoofGun": {
+                "_type": "gameobject",
+                "go": "05b5e0f9-9c23-4cda-809f-d5f7846b575e"
+              },
+              "RoofType": 1
+            }
+          ],
+          "Children": [
+            {
+              "__guid": "f2a7414a-72cf-4351-ad0a-69c188a92464",
+              "__version": 2,
+              "Name": "Seat 2",
+              "Flags": 0,
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            },
+            {
+              "__guid": "cc5247ef-c6b5-4b28-a95b-9a9e14a00083",
+              "__version": 2,
+              "Name": "View 2",
+              "Flags": 0,
+              "Position": "25,-21,137",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            }
+          ]
+        },
+        {
+          "__guid": "812e5651-4042-474c-8e41-afb983bc7b6c",
+          "__version": 2,
+          "Name": "Crew 3",
+          "Flags": 0,
+          "Position": "-25,-21,-24",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "StTrackedSeat",
+              "__guid": "2551db69-2342-491e-ba87-12fee358a6eb",
+              "__enabled": true,
+              "Flags": 0,
+              "Number": 3,
+              "SeatPosition": {
+                "_type": "gameobject",
+                "go": "ee24d6da-405f-4a61-976c-809126613f52"
+              },
+              "EyePosition": {
+                "_type": "gameobject",
+                "go": "5975c7b1-0071-4853-a652-5bb003344e4f"
+              },
+              "ExitPoints": [
+                {
+                  "_type": "gameobject",
+                  "go": "26016b3d-d0fc-46de-a5f2-92c8e71f60d8"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "6de1835c-0d68-4977-8cd4-b6c8f7981731"
+                }
+              ],
+              "AllowWeapons": false,
+              "SitPose": 0,
+              "TooltipTitle": "M1A1 Abrams",
+              "TooltipDescription": "Ride",
+              "YawRange": "-180,180",
+              "PitchRange": "-75,70"
+            }
+          ],
+          "Children": [
+            {
+              "__guid": "ee24d6da-405f-4a61-976c-809126613f52",
+              "__version": 2,
+              "Name": "Seat 3",
+              "Flags": 0,
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            },
+            {
+              "__guid": "5975c7b1-0071-4853-a652-5bb003344e4f",
+              "__version": 2,
+              "Name": "View 3",
+              "Flags": 0,
+              "Position": "-26,21,137",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            }
+          ]
+        },
+        {
+          "__guid": "f7d9d8ac-1755-4ec8-bd77-5f88eefb6d8d",
+          "__version": 2,
+          "Name": "Hull dress",
+          "Flags": 0,
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "d1078f77-2635-42bc-b881-727abd4e5c7d",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/trim.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "2bf4d760-1b35-422a-b9c0-dd0ef0fcd494",
+          "__version": 2,
+          "Name": "wheel0",
+          "Flags": 0,
+          "Position": "-120.211,-56.2735,-10.4605",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "58219d2b-bde9-44a4-8f40-9d7a8dd3c2ee",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel0.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "ce335024-dc1d-4fd7-896f-c83428987f5c",
+          "__version": 2,
+          "Name": "wheel1",
+          "Flags": 0,
+          "Position": "-120.208,56.3608,-10.4605",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "b9658ab2-5b1e-453c-8962-f6c402a39fc5",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel1.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "07a67d6f-a06a-456f-83c3-6be5a7e18a83",
+          "__version": 2,
+          "Name": "wheel2",
+          "Flags": 0,
+          "Position": "-89.2954,-56.2734,-22.2496",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "6a896f15-3ed2-479d-bc58-eadc1d3d1a82",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel2.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "8c9e3ac3-6740-488c-aa96-3510d1bc1798",
+          "__version": 2,
+          "Name": "wheel3",
+          "Flags": 0,
+          "Position": "-89.2928,56.0427,-22.2496",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "863622cf-815d-4857-948e-cbf2f16b190e",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel3.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "7a683c42-59ea-46c4-832f-ea1e663ceada",
+          "__version": 2,
+          "Name": "wheel4",
+          "Flags": 0,
+          "Position": "-59.2376,-56.2741,-22.2496",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "02ccd035-f016-4251-b1a4-0796535bdc1c",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel4.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "8ca8476c-e773-4988-b920-a33306eae9f4",
+          "__version": 2,
+          "Name": "wheel5",
+          "Flags": 0,
+          "Position": "-59.235,56.042,-22.2496",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "691d1967-77b1-4b3f-8c59-c57c9026edf6",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel5.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "c889bcc9-e7ec-4f02-ba02-abe88f18c9e4",
+          "__version": 2,
+          "Name": "wheel6",
+          "Flags": 0,
+          "Position": "-30.9283,-56.2747,-22.2496",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "7a1559f7-4790-4338-9058-b127836b0a5b",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel6.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "c3c6ade5-7843-4b22-a3b0-7b120471e58e",
+          "__version": 2,
+          "Name": "wheel7",
+          "Flags": 0,
+          "Position": "-30.9258,56.0414,-22.2496",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "85f5bb82-ac8b-4b5e-91c6-a3190c297e89",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel7.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "9cb42d35-bc55-40dc-8572-53bedb77a20c",
+          "__version": 2,
+          "Name": "wheel8",
+          "Flags": 0,
+          "Position": "-2.2027,-56.2753,-22.2496",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "54a877d3-7171-42cd-8703-499afcfc6ddf",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel8.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "7f230dea-2c02-42e0-a072-da2967f7b1ef",
+          "__version": 2,
+          "Name": "wheel9",
+          "Flags": 0,
+          "Position": "-2.2002,56.0407,-22.2496",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "8c2b0281-30b8-4529-8a7a-1151e4a83779",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel9.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "c8b268bd-83d3-4cea-94df-98c1c969530c",
+          "__version": 2,
+          "Name": "wheel10",
+          "Flags": 0,
+          "Position": "25.9401,-56.276,-22.2496",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "c618100f-6cdd-44e8-9826-f83ec3448add",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel10.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "e13f2ca2-3e3d-4f05-9538-2067eee86387",
+          "__version": 2,
+          "Name": "wheel11",
+          "Flags": 0,
+          "Position": "25.9427,56.0401,-22.2496",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "6f6b91f7-ccfa-4cc7-9dd9-8c9752d4cee9",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel11.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "de30ec2b-8d3c-4bf9-8e2e-32318e900203",
+          "__version": 2,
+          "Name": "wheel12",
+          "Flags": 0,
+          "Position": "55.7481,-56.2766,-22.2496",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "321d2dca-55e6-4372-a0c3-f4a3688b8fc6",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel12.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "1fcc49d6-885c-4cf5-9542-e0897f576f3c",
+          "__version": 2,
+          "Name": "wheel13",
+          "Flags": 0,
+          "Position": "55.7506,56.0394,-22.2496",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "f96e899a-6b8e-4066-af8e-0e13e76d3550",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel13.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "3d890b70-f803-4d2b-8a3c-426eb29c1cd5",
+          "__version": 2,
+          "Name": "wheel14",
+          "Flags": 0,
+          "Position": "90.7184,-56.2774,-22.2496",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "a88ad542-2588-4c2f-8a47-1a36419ee300",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel14.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "1dd079dc-6495-4766-b197-2839ff5f2a03",
+          "__version": 2,
+          "Name": "wheel15",
+          "Flags": 0,
+          "Position": "90.7209,56.0387,-22.2496",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "fec7b44e-0c54-4c4e-8516-8437c633cd4e",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel15.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "9983c8dc-908a-45ba-bdc8-f4e3050662b5",
+          "__version": 2,
+          "Name": "wheel16",
+          "Flags": 0,
+          "Position": "123.764,-56.2782,-8.821",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "17475bcf-4a6f-4e96-9cf6-4345986f4c86",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel16.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "792a15b5-0ade-49ee-9787-a9ab324f57ce",
+          "__version": 2,
+          "Name": "wheel17",
+          "Flags": 0,
+          "Position": "123.766,56.0379,-8.821",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "36dc3eb3-16fb-4903-915c-ae6248bd5824",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/abrams/wheel17.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        }
+      ],
+      "__properties": {
+        "NetworkInterpolation": true,
+        "TimeScale": 1,
+        "WantsSystemScene": true,
+        "Metadata": {}
+      },
+      "__variables": []
+    },
+    "ResourceVersion": 2,
+    "ShowInMenu": false,
+    "DontBreakAsTemplate": false,
+    "__references": [],
+    "__version": 2
+  }
+]

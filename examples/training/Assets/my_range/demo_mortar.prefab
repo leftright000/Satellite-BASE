@@ -1,0 +1,481 @@
+{
+  "RootObject": {
+    "__guid": "1546999e-512b-41e2-ae61-efb55a9ba85b",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "Training Mortar",
+    "Position": "0,0,0",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "Tags": "satellite_ground",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkFlags": 0,
+    "NetworkOrphaned": 0,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [
+      {
+        "__type": "Sandbox.Prop",
+        "__guid": "3a6f1033-6ab9-43eb-b1bd-c4e1a2d26aeb",
+        "__enabled": true,
+        "Flags": 0,
+        "Health": 1000000000.0,
+        "Model": null,
+        "IsStatic": false,
+        "StartAsleep": false
+      },
+      {
+        "__type": "SatelliteGroundWeapon",
+        "__guid": "443bac1a-ffc2-4e3e-abdd-a5fc1313deb7",
+        "__enabled": true,
+        "Flags": 0,
+        "Kind": 2,
+        "AllowWeapons": false,
+        "SitPose": 0,
+        "Traverse": {
+          "_type": "gameobject",
+          "go": "893133cc-3f73-49b2-9645-85218736d538"
+        },
+        "Cradle": {
+          "_type": "gameobject",
+          "go": "b878f516-38e3-4c6f-bc83-a17b7fa6fc62"
+        },
+        "Muzzle": "46.9,0,0",
+        "Sight": "-23,15,51",
+        "SeatPosition": {
+          "_type": "gameobject",
+          "go": "44ee138a-c10f-4e3a-b225-1f332411e36e"
+        },
+        "EyePosition": {
+          "_type": "gameobject",
+          "go": "f3296a86-b08d-467e-a416-f85fd4ce9869"
+        },
+        "ExitPoints": [
+          {
+            "_type": "gameobject",
+            "go": "5da334ea-d501-45e5-a692-7601cd0f59a5"
+          },
+          {
+            "_type": "gameobject",
+            "go": "4b0381c8-af02-4ffd-bded-55b1d7faba4e"
+          }
+        ],
+        "TooltipTitle": "Training Mortar",
+        "TooltipDescription": "Operate weapon",
+        "TooltipIcon": "gps_fixed",
+        "Brace": {
+          "_type": "gameobject",
+          "go": "57cacd3b-f87d-4851-bb8d-01680026c80c"
+        },
+        "ServiceTime": 4.5
+      },
+      {
+        "__type": "Sandbox.BoxCollider",
+        "__guid": "0d53362b-5c9e-42ca-a406-b1e500ce454b",
+        "__enabled": true,
+        "Flags": 0,
+        "Center": "0.0,0.0,-0.6",
+        "Scale": "14.0,17.0,8.6",
+        "Friction": 0.97
+      },
+      {
+        "__type": "Sandbox.Rigidbody",
+        "__guid": "cec0253e-2c2e-4855-a5a4-bae203020c15",
+        "__enabled": true,
+        "Flags": 0,
+        "Gravity": true,
+        "MotionEnabled": false,
+        "EnableImpactDamage": false,
+        "MassOverride": 80
+      }
+    ],
+    "Children": [
+      {
+        "__guid": "893133cc-3f73-49b2-9645-85218736d538",
+        "__version": 2,
+        "Flags": 0,
+        "Name": "Traverse",
+        "Position": "0,0,0",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Tags": "",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkFlags": 0,
+        "NetworkOrphaned": 0,
+        "NetworkTransmit": true,
+        "OwnerTransfer": 1,
+        "Components": [],
+        "Children": [
+          {
+            "__guid": "b878f516-38e3-4c6f-bc83-a17b7fa6fc62",
+            "__version": 2,
+            "Flags": 0,
+            "Name": "Cradle",
+            "Position": "0,0,0",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Tags": "",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkFlags": 0,
+            "NetworkOrphaned": 0,
+            "NetworkTransmit": true,
+            "OwnerTransfer": 1,
+            "Components": [],
+            "Children": [
+              {
+                "__guid": "f3296a86-b08d-467e-a416-f85fd4ce9869",
+                "__version": 2,
+                "Flags": 0,
+                "Name": "Sight",
+                "Position": "-23,15,51",
+                "Rotation": "0,0,0,1",
+                "Scale": "1,1,1",
+                "Tags": "",
+                "Enabled": true,
+                "NetworkMode": 2,
+                "NetworkFlags": 0,
+                "NetworkOrphaned": 0,
+                "NetworkTransmit": true,
+                "OwnerTransfer": 1,
+                "Components": [],
+                "Children": [],
+                "__properties": {
+                  "NetworkInterpolation": true,
+                  "TimeScale": 1,
+                  "WantsSystemScene": true,
+                  "Metadata": {}
+                },
+                "__variables": []
+              },
+              {
+                "__guid": "2b309cf2-d0b6-4249-9dba-e6dcb50c8363",
+                "__version": 2,
+                "Flags": 0,
+                "Name": "gun_finish",
+                "Position": "0,0,0",
+                "Rotation": "0,0,0,1",
+                "Scale": "0.7,0.7,0.7",
+                "Tags": "",
+                "Enabled": true,
+                "NetworkMode": 2,
+                "NetworkFlags": 0,
+                "NetworkOrphaned": 0,
+                "NetworkTransmit": true,
+                "OwnerTransfer": 1,
+                "Components": [
+                  {
+                    "__type": "Sandbox.ModelRenderer",
+                    "__guid": "c16c2e1c-5396-4a51-ad44-a57699438fa1",
+                    "__enabled": true,
+                    "Flags": 0,
+                    "Model": "models/satellite_support/ground/mortar/gun_finish.vmdl"
+                  }
+                ],
+                "Children": [],
+                "__properties": {
+                  "NetworkInterpolation": true,
+                  "TimeScale": 1,
+                  "WantsSystemScene": true,
+                  "Metadata": {}
+                },
+                "__variables": []
+              },
+              {
+                "__guid": "a2d3fb16-253f-486f-a436-8f4ea5425ed0",
+                "__version": 2,
+                "Flags": 0,
+                "Name": "gun_band",
+                "Position": "0,0,0",
+                "Rotation": "0,0,0,1",
+                "Scale": "0.7,0.7,0.7",
+                "Tags": "",
+                "Enabled": true,
+                "NetworkMode": 2,
+                "NetworkFlags": 0,
+                "NetworkOrphaned": 0,
+                "NetworkTransmit": true,
+                "OwnerTransfer": 1,
+                "Components": [
+                  {
+                    "__type": "Sandbox.ModelRenderer",
+                    "__guid": "5d80a748-9a3d-4632-87a4-bdc74d3ef473",
+                    "__enabled": true,
+                    "Flags": 0,
+                    "Model": "models/satellite_support/ground/mortar/gun_band.vmdl"
+                  }
+                ],
+                "Children": [],
+                "__properties": {
+                  "NetworkInterpolation": true,
+                  "TimeScale": 1,
+                  "WantsSystemScene": true,
+                  "Metadata": {}
+                },
+                "__variables": []
+              },
+              {
+                "__guid": "b801ad76-f256-4856-beae-fb5ee880c5d1",
+                "__version": 2,
+                "Flags": 0,
+                "Name": "Hull Mortar",
+                "Position": "17.0,0.0,16.0",
+                "Rotation": "0.0,-0.3686462,0.0,0.9295698",
+                "Scale": "1,1,1",
+                "Tags": "",
+                "Enabled": true,
+                "NetworkMode": 2,
+                "NetworkFlags": 0,
+                "NetworkOrphaned": 0,
+                "NetworkTransmit": true,
+                "OwnerTransfer": 1,
+                "Components": [
+                  {
+                    "__type": "Sandbox.BoxCollider",
+                    "__guid": "7e3b35d3-c16e-495c-96a1-09fab710bc94",
+                    "__enabled": true,
+                    "Flags": 0,
+                    "Center": "0.0,0.0,0.0",
+                    "Scale": "46.6904701,6.0,6.0",
+                    "Friction": 0.97
+                  }
+                ],
+                "Children": [],
+                "__properties": {
+                  "NetworkInterpolation": true,
+                  "TimeScale": 1,
+                  "WantsSystemScene": true,
+                  "Metadata": {}
+                },
+                "__variables": []
+              }
+            ],
+            "__properties": {
+              "NetworkInterpolation": true,
+              "TimeScale": 1,
+              "WantsSystemScene": true,
+              "Metadata": {}
+            },
+            "__variables": []
+          },
+          {
+            "__guid": "44ee138a-c10f-4e3a-b225-1f332411e36e",
+            "__version": 2,
+            "Flags": 0,
+            "Name": "Operator",
+            "Position": "-13,18,-5.1",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Tags": "",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkFlags": 0,
+            "NetworkOrphaned": 0,
+            "NetworkTransmit": true,
+            "OwnerTransfer": 1,
+            "Components": [],
+            "Children": [],
+            "__properties": {
+              "NetworkInterpolation": true,
+              "TimeScale": 1,
+              "WantsSystemScene": true,
+              "Metadata": {}
+            },
+            "__variables": []
+          },
+          {
+            "__guid": "57cacd3b-f87d-4851-bb8d-01680026c80c",
+            "__version": 2,
+            "Flags": 0,
+            "Name": "yaw_finish",
+            "Position": "0,0,0",
+            "Rotation": "0,0,0,1",
+            "Scale": "0.7,0.7,0.7",
+            "Tags": "",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkFlags": 0,
+            "NetworkOrphaned": 0,
+            "NetworkTransmit": true,
+            "OwnerTransfer": 1,
+            "Components": [
+              {
+                "__type": "Sandbox.ModelRenderer",
+                "__guid": "3a03ba2c-6f7b-4089-a757-8276fe327533",
+                "__enabled": true,
+                "Flags": 0,
+                "Model": "models/satellite_support/ground/mortar/yaw_finish.vmdl"
+              },
+              {
+                "__type": "Sandbox.BoxCollider",
+                "__guid": "463eee91-a72d-4ba1-8f8c-bac25db002ac",
+                "__enabled": true,
+                "Flags": 0,
+                "Center": "30.7142857,-2.1428571,19.7619048",
+                "Scale": "8.5714286,10.0,11.4285714",
+                "Friction": 0.97
+              },
+              {
+                "__type": "Sandbox.BoxCollider",
+                "__guid": "c8ab0401-e75c-4aa7-a26c-b1b84e302cce",
+                "__enabled": true,
+                "Flags": 0,
+                "Center": "35.0,-6.4285714,10.7142857",
+                "Scale": "8.5714286,10.0,11.4285714",
+                "Friction": 0.97
+              },
+              {
+                "__type": "Sandbox.BoxCollider",
+                "__guid": "3933585d-7379-4cec-a205-2a111adfe60d",
+                "__enabled": true,
+                "Flags": 0,
+                "Center": "39.2857143,-10.7142857,1.6666667",
+                "Scale": "8.5714286,10.0,11.4285714",
+                "Friction": 0.97
+              },
+              {
+                "__type": "Sandbox.BoxCollider",
+                "__guid": "d3adecdf-b96e-4fb2-9c5f-9e64e674aab9",
+                "__enabled": true,
+                "Flags": 0,
+                "Center": "30.7142857,2.1428571,19.7619048",
+                "Scale": "8.5714286,10.0,11.4285714",
+                "Friction": 0.97
+              },
+              {
+                "__type": "Sandbox.BoxCollider",
+                "__guid": "4d66f47d-cd52-4123-a86d-9947f1371c7a",
+                "__enabled": true,
+                "Flags": 0,
+                "Center": "35.0,6.4285714,10.7142857",
+                "Scale": "8.5714286,10.0,11.4285714",
+                "Friction": 0.97
+              },
+              {
+                "__type": "Sandbox.BoxCollider",
+                "__guid": "a63cba1e-cf1c-4109-aa8b-bbba554b5c89",
+                "__enabled": true,
+                "Flags": 0,
+                "Center": "39.2857143,10.7142857,1.6666667",
+                "Scale": "8.5714286,10.0,11.4285714",
+                "Friction": 0.97
+              }
+            ],
+            "Children": [],
+            "__properties": {
+              "NetworkInterpolation": true,
+              "TimeScale": 1,
+              "WantsSystemScene": true,
+              "Metadata": {}
+            },
+            "__variables": []
+          }
+        ],
+        "__properties": {
+          "NetworkInterpolation": true,
+          "TimeScale": 1,
+          "WantsSystemScene": true,
+          "Metadata": {}
+        },
+        "__variables": []
+      },
+      {
+        "__guid": "5da334ea-d501-45e5-a692-7601cd0f59a5",
+        "__version": 2,
+        "Flags": 0,
+        "Name": "Exit0",
+        "Position": "-32,-51.0,0.9000000000000004",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Tags": "",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkFlags": 0,
+        "NetworkOrphaned": 0,
+        "NetworkTransmit": true,
+        "OwnerTransfer": 1,
+        "Components": [],
+        "Children": [],
+        "__properties": {
+          "NetworkInterpolation": true,
+          "TimeScale": 1,
+          "WantsSystemScene": true,
+          "Metadata": {}
+        },
+        "__variables": []
+      },
+      {
+        "__guid": "4b0381c8-af02-4ffd-bded-55b1d7faba4e",
+        "__version": 2,
+        "Flags": 0,
+        "Name": "Exit1",
+        "Position": "-32,51.0,0.9000000000000004",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Tags": "",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkFlags": 0,
+        "NetworkOrphaned": 0,
+        "NetworkTransmit": true,
+        "OwnerTransfer": 1,
+        "Components": [],
+        "Children": [],
+        "__properties": {
+          "NetworkInterpolation": true,
+          "TimeScale": 1,
+          "WantsSystemScene": true,
+          "Metadata": {}
+        },
+        "__variables": []
+      },
+      {
+        "__guid": "c7878bbc-c30f-4d89-a72c-afc0106bc0ad",
+        "__version": 2,
+        "Flags": 0,
+        "Name": "base_finish",
+        "Position": "0,0,0",
+        "Rotation": "0,0,0,1",
+        "Scale": "0.7,0.7,0.7",
+        "Tags": "",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkFlags": 0,
+        "NetworkOrphaned": 0,
+        "NetworkTransmit": true,
+        "OwnerTransfer": 1,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "fc9b19f9-17bb-437f-80bd-96d7cc571d0e",
+            "__enabled": true,
+            "Flags": 0,
+            "Model": "models/satellite_support/ground/mortar/base_finish.vmdl"
+          }
+        ],
+        "Children": [],
+        "__properties": {
+          "NetworkInterpolation": true,
+          "TimeScale": 1,
+          "WantsSystemScene": true,
+          "Metadata": {}
+        },
+        "__variables": []
+      }
+    ],
+    "__properties": {
+      "NetworkInterpolation": true,
+      "TimeScale": 1,
+      "WantsSystemScene": true,
+      "Metadata": {}
+    },
+    "__variables": []
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false,
+  "DontBreakAsTemplate": false,
+  "__references": [],
+  "__version": 2
+}

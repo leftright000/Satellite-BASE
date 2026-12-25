@@ -1,0 +1,881 @@
+[
+  {
+    "Prefab": "entity/satellite_ground_aa.prefab",
+    "Title": "Twin AA Gun",
+    "Description": "Look at the mount and press Use (default E) to operate / Mouse - aim / LMB - fire / RMB - sights / R - reload / Physgun - rotate base",
+    "Category": "Satellite Fire Support/Ground Weapons/Anti-Aircraft",
+    "IncludeCode": true,
+    "Developer": false,
+    "__references": [],
+    "__version": 0
+  },
+  {
+    "RootObject": {
+      "__guid": "f32b3d1b-a05f-49d6-b0c8-ab8d0a41a7ef",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Twin AA Gun",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "satellite_ground",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.Prop",
+          "__guid": "6680b85a-064b-4ee3-914b-9251e9a1ae63",
+          "__enabled": true,
+          "Flags": 0,
+          "Health": 1000000000.0,
+          "Model": null,
+          "IsStatic": false,
+          "StartAsleep": false
+        },
+        {
+          "__type": "SatelliteGroundWeapon",
+          "__guid": "c1c14a01-61e2-48e9-842f-9e1a2a154030",
+          "__enabled": true,
+          "Flags": 0,
+          "Kind": 1,
+          "AllowWeapons": false,
+          "SitPose": 1,
+          "Traverse": {
+            "_type": "gameobject",
+            "go": "b8bace0b-4c21-43a6-a24c-69bbca2e1d58"
+          },
+          "Cradle": {
+            "_type": "gameobject",
+            "go": "78f48d84-fee4-450a-8ce3-04297332a6c0"
+          },
+          "Muzzle": "111,5.2,0",
+          "Sight": "12,0,11",
+          "SeatPosition": {
+            "_type": "gameobject",
+            "go": "81cc604b-593c-45cf-8681-872367572294"
+          },
+          "EyePosition": {
+            "_type": "gameobject",
+            "go": "a53a575d-f965-47eb-9996-92e7311587ed"
+          },
+          "ExitPoints": [
+            {
+              "_type": "gameobject",
+              "go": "35e35ea9-42de-4867-adbc-b3ecb2cfe047"
+            },
+            {
+              "_type": "gameobject",
+              "go": "ca0e4ee9-3a8a-44b4-983e-8b8d56f5a9e1"
+            }
+          ],
+          "TooltipTitle": "Twin AA Gun",
+          "TooltipDescription": "Operate weapon",
+          "TooltipIcon": "gps_fixed",
+          "Ocular": "-43,5,11"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "5ab7b561-0b64-461c-86a5-9e47d17c0924",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "-9.0,0.0,-29.0",
+          "Scale": "50.0,47.0,19.0",
+          "Friction": 0.97
+        },
+        {
+          "__type": "Sandbox.Rigidbody",
+          "__guid": "f718ed94-f15d-410b-9fe7-0ba1f213ffe6",
+          "__enabled": true,
+          "Flags": 0,
+          "Gravity": true,
+          "MotionEnabled": false,
+          "EnableImpactDamage": false,
+          "MassOverride": 650
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "04f47fa0-bece-46b2-9703-c8ec742923a4",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "-16.0,-60.0,-26.0",
+          "Scale": "35.0,28.0,18.0",
+          "Friction": 0.97
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "43e47077-ac1b-4d3c-a0c7-efeb57337eec",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "-16.0,60.0,-26.0",
+          "Scale": "35.0,28.0,18.0",
+          "Friction": 0.97
+        }
+      ],
+      "Children": [
+        {
+          "__guid": "b8bace0b-4c21-43a6-a24c-69bbca2e1d58",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Traverse",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.BoxCollider",
+              "__guid": "bebda31a-476f-4942-9ee0-334e47d28264",
+              "__enabled": true,
+              "Flags": 0,
+              "Center": "-14.0,0.0,-16.0",
+              "Scale": "54.0,69.0,9.0",
+              "Friction": 0.97
+            },
+            {
+              "__type": "Sandbox.BoxCollider",
+              "__guid": "f9f204ae-7623-4242-a788-f339c39e7883",
+              "__enabled": true,
+              "Flags": 0,
+              "Center": "-24.0,0.0,6.0",
+              "Scale": "15.0,18.0,37.0",
+              "Friction": 0.97
+            },
+            {
+              "__type": "Sandbox.BoxCollider",
+              "__guid": "0428351f-6030-4de4-936c-aea4ba1f8813",
+              "__enabled": true,
+              "Flags": 0,
+              "Center": "-3.0,-27.0,0.0",
+              "Scale": "22.0,18.0,22.0",
+              "Friction": 0.97
+            },
+            {
+              "__type": "Sandbox.BoxCollider",
+              "__guid": "8e2d639f-041d-4c02-a38c-ae2033937d2b",
+              "__enabled": true,
+              "Flags": 0,
+              "Center": "-36.0,-24.0,-12.0",
+              "Scale": "17.0,18.0,12.0",
+              "Friction": 0.97
+            },
+            {
+              "__type": "Sandbox.BoxCollider",
+              "__guid": "05749624-c144-4b5c-82ed-c772cc70dea5",
+              "__enabled": true,
+              "Flags": 0,
+              "Center": "-3.0,27.0,0.0",
+              "Scale": "22.0,18.0,22.0",
+              "Friction": 0.97
+            },
+            {
+              "__type": "Sandbox.BoxCollider",
+              "__guid": "82e72445-51d2-4487-a8b8-3801efbc9b55",
+              "__enabled": true,
+              "Flags": 0,
+              "Center": "-36.0,24.0,-12.0",
+              "Scale": "17.0,18.0,12.0",
+              "Friction": 0.97
+            }
+          ],
+          "Children": [
+            {
+              "__guid": "78f48d84-fee4-450a-8ce3-04297332a6c0",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Cradle",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": [
+                {
+                  "__guid": "a53a575d-f965-47eb-9996-92e7311587ed",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Sight",
+                  "Position": "12,0,11",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                },
+                {
+                  "__guid": "33fb8994-7207-4282-afa8-bb2908ec1f32",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "gun_finish",
+                  "Position": "0,0,0",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "82b844ea-71de-4154-8c0c-5503c449517f",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "models/satellite_support/ground/aa/gun_finish.vmdl"
+                    }
+                  ],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                },
+                {
+                  "__guid": "8b3bc75c-09d4-41f3-abc0-39e6e0845c8b",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "gun_tube",
+                  "Position": "0,0,0",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "57bfd805-da01-493a-9a6b-904f60d793cb",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "models/satellite_support/ground/aa/gun_tube.vmdl"
+                    }
+                  ],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                },
+                {
+                  "__guid": "92d73e99-b75f-40df-afbc-0a320027134b",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Hull Bore-1",
+                  "Position": "47.75,-5.2,47.75",
+                  "Rotation": "0.0,-0.3826834,0.0,0.9238795",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.BoxCollider",
+                      "__guid": "9a4f535a-b9d3-4fda-bfdc-422b70db04d4",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Center": "0.0,0.0,0.0",
+                      "Scale": "86.9741341,4.0,4.0",
+                      "Friction": 0.97
+                    }
+                  ],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                },
+                {
+                  "__guid": "a0c42a3f-93cb-4fca-8b48-8da8021033b0",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Hull Bore1",
+                  "Position": "47.75,5.2,47.75",
+                  "Rotation": "0.0,-0.3826834,0.0,0.9238795",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.BoxCollider",
+                      "__guid": "04988c80-25ba-4fd8-9e50-bf0e714af758",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Center": "0.0,0.0,0.0",
+                      "Scale": "86.9741341,4.0,4.0",
+                      "Friction": 0.97
+                    }
+                  ],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                },
+                {
+                  "__guid": "121ec0b7-9dd8-42fd-902a-731cea379c7f",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Hull Block",
+                  "Position": "9.0,0.0,9.0",
+                  "Rotation": "0.0,-0.3826834,0.0,0.9238795",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.BoxCollider",
+                      "__guid": "3e0b3ff1-5c00-4243-8e65-4e145fa20505",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Center": "0.0,0.0,0.0",
+                      "Scale": "45.254834,25.0,17.0",
+                      "Friction": 0.97
+                    }
+                  ],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                }
+              ],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "81cc604b-593c-45cf-8681-872367572294",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Operator",
+              "Position": "-34,22.5,-29",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": [],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "c0a53e3e-bfc9-4d31-bef0-633acb89ad49",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "yaw_finish",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "ad81f825-5dde-4967-a2ae-013add80309f",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Model": "models/satellite_support/ground/aa/yaw_finish.vmdl"
+                }
+              ],
+              "Children": [],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "6ba561bc-8eb1-414c-bac5-970e7ee3a630",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "yaw_deck",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "5be1ba27-a50a-4390-ad11-dea1a0fd06ca",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Model": "models/satellite_support/ground/aa/yaw_deck.vmdl"
+                }
+              ],
+              "Children": [],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "821fe0c4-a123-4750-9c4f-2243d7eeb04d",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "yaw_pad",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "661cda90-0ce0-48b5-ab8b-a8258bd01dd1",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Model": "models/satellite_support/ground/aa/yaw_pad.vmdl"
+                }
+              ],
+              "Children": [],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "ba64e01e-4e82-43a2-b02e-83192c5656d1",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "yaw_back",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "583bd4f8-500d-4b95-9621-dd91e4c2cee0",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Model": "models/satellite_support/ground/aa/yaw_back.vmdl"
+                }
+              ],
+              "Children": [],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "5b01bcf0-8c28-40b4-8602-0a196ff5f17d",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "feed_left",
+              "Position": "0.0,0.0,0.0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "a7661844-6ff6-4ddb-ad68-46650787fc15",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Model": "models/satellite_support/ground/aa/feed_left.vmdl"
+                }
+              ],
+              "Children": [],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "ff730b3f-185f-4b56-a51e-bab7d6b3c0c2",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "feed_right",
+              "Position": "0.0,0.0,0.0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "f92c9ad1-a89d-47f1-aebf-5bfb33d02bfb",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Model": "models/satellite_support/ground/aa/feed_right.vmdl"
+                }
+              ],
+              "Children": [],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            }
+          ],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        },
+        {
+          "__guid": "35e35ea9-42de-4867-adbc-b3ecb2cfe047",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Exit0",
+          "Position": "-66.0,-81.0,-40.1",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": [],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        },
+        {
+          "__guid": "ca0e4ee9-3a8a-44b4-983e-8b8d56f5a9e1",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Exit1",
+          "Position": "-66.0,81.0,-40.1",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": [],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        },
+        {
+          "__guid": "ff43cb36-43a8-4fec-bfc1-26d51e6953d0",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "base_finish",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "fd205c88-c64a-4ba2-9798-1b8433c5c715",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "models/satellite_support/ground/aa/base_finish.vmdl"
+            }
+          ],
+          "Children": [],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        },
+        {
+          "__guid": "89d81702-db19-4713-b03a-c5e5261c888a",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "base_rubber",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "29cafa53-9979-4978-972d-91a644c2aa07",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "models/satellite_support/ground/aa/base_rubber.vmdl"
+            }
+          ],
+          "Children": [],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        },
+        {
+          "__guid": "beb607b8-b25d-4481-bfc7-45b7e1bb3044",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Hull Rear-1",
+          "Position": "-32.0,-18.5,-37.0",
+          "Rotation": "0.0915361,0.041855,-0.9048188,0.4137296",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.BoxCollider",
+              "__guid": "17ccafa0-71e3-4adf-859a-ba65e735736f",
+              "__enabled": true,
+              "Flags": 0,
+              "Center": "0.0,0.0,0.0",
+              "Scale": "49.9299509,10.0,7.0",
+              "Friction": 0.97
+            }
+          ],
+          "Children": [],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        },
+        {
+          "__guid": "2a7725cf-9efe-4426-b91f-842806b222ba",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Hull Rear1",
+          "Position": "-32.0,18.5,-37.0",
+          "Rotation": "-0.0915361,0.041855,0.9048188,0.4137296",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.BoxCollider",
+              "__guid": "cedf64d7-5fab-4e8f-a554-bcf9a8da4b07",
+              "__enabled": true,
+              "Flags": 0,
+              "Center": "0.0,0.0,0.0",
+              "Scale": "49.9299509,10.0,7.0",
+              "Friction": 0.97
+            }
+          ],
+          "Children": [],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        },
+        {
+          "__guid": "dc8932db-bb49-4945-8888-48839740801b",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Hull Front",
+          "Position": "14.5,0.0,-37.5",
+          "Rotation": "0.0,0.1498931,0.0,0.9887022",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.BoxCollider",
+              "__guid": "9d8c2e29-ab06-4808-8251-9132a1f5920c",
+              "__enabled": true,
+              "Flags": 0,
+              "Center": "0.0,0.0,0.0",
+              "Scale": "30.3644529,14.0,7.0",
+              "Friction": 0.97
+            }
+          ],
+          "Children": [],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        }
+      ],
+      "__properties": {
+        "NetworkInterpolation": true,
+        "TimeScale": 1,
+        "WantsSystemScene": true,
+        "Metadata": {}
+      },
+      "__variables": []
+    },
+    "ResourceVersion": 2,
+    "ShowInMenu": false,
+    "DontBreakAsTemplate": false,
+    "__references": [],
+    "__version": 2
+  }
+]

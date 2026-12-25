@@ -1,0 +1,80 @@
+[
+  {
+    "Prefab": "entity/satellite_bomb.prefab",
+    "Title": "M-01  Air-Dropped Bomb",
+    "Description": "Medium  /  General purpose blast. Direct hits deal extra vehicle damage. Drop from height.",
+    "Category": "Satellite Fire Support/Ordnance/Bombs/Medium",
+    "IncludeCode": true,
+    "Developer": false,
+    "__references": [],
+    "__version": 0
+  },
+  {
+    "RootObject": {
+      "__guid": "781fec05-6132-42cb-876e-921b7b5d7ffb",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Air-dropped bomb",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "SatelliteMunition",
+          "__guid": "190c0bc1-8f23-4bfd-9cdd-7e0a8cff9b12",
+          "__enabled": true,
+          "Flags": 0,
+          "CallType": 3
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "786e30a5-7e9f-4d68-93ed-0f27a323bdba",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "36.0,9.24,9.346",
+          "Static": false,
+          "IsTrigger": false
+        },
+        {
+          "__type": "Sandbox.Rigidbody",
+          "__guid": "577b9d27-5e53-4ad3-b9e5-304744e72076",
+          "__enabled": true,
+          "Flags": 0,
+          "Gravity": true,
+          "MotionEnabled": true,
+          "EnableImpactDamage": false,
+          "CollisionEventsEnabled": true
+        },
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__enabled": true,
+          "Model": "models/st_arsenal/blast.vmdl",
+          "__guid": "ba538a20-6ce5-40ad-93cb-175170fe24b0"
+        }
+      ],
+      "Children": [],
+      "__properties": {
+        "NetworkInterpolation": true,
+        "TimeScale": 1,
+        "WantsSystemScene": true,
+        "Metadata": {}
+      },
+      "__variables": []
+    },
+    "ResourceVersion": 2,
+    "ShowInMenu": false,
+    "MenuPath": null,
+    "MenuIcon": null,
+    "DontBreakAsTemplate": false,
+    "__references": [],
+    "__version": 0
+  }
+]

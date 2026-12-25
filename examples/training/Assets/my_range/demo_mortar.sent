@@ -1,0 +1,10 @@
+{
+  "Prefab": "my_range/demo_mortar.prefab",
+  "Title": "Training Mortar",
+  "Description": "Look at the mount and press Use (default E) to operate / Mouse - aim / LMB - fire / RMB - impact view / R - reload / Physgun - rotate base",
+  "Category": "Satellite Fire Support/Ground Weapons/Mortars",
+  "IncludeCode": true,
+  "Developer": false,
+  "__references": [],
+  "__version": 0
+}

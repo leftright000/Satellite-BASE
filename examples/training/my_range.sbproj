@@ -1,0 +1,17 @@
+{
+  "Title": "Training Mortar [ST BASE]",
+  "Type": "addon",
+  "Org": "local",
+  "Ident": "my_range",
+  "Schema": 1,
+  "IncludeSourceFiles": true,
+  "Resources": "data/st_base/my_range.json",
+  "PublishUsedAssetsOnly": false,
+  "PackageReferences": [
+    "local.satellite_fire_support"
+  ],
+  "Metadata": {
+    "ParentPackage": "facepunch.sandbox",
+    "WorkshopTags": []
+  }
+}

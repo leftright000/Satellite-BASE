@@ -1,0 +1,526 @@
+[
+  {
+    "Prefab": "entity/st_remote/atlas.prefab",
+    "Title": "Atlas UAV",
+    "Description": "Three heavy drops / E link or disconnect / WASD fly / Mouse steer / Space climb / Ctrl descend / LMB payload / RMB optics",
+    "Category": "Satellite Fire Support/Drones/UAV",
+    "IncludeCode": true,
+    "Developer": false,
+    "__references": [],
+    "__version": 0
+  },
+  {
+    "RootObject": {
+      "__guid": "4d6cf9d5-03b6-44d9-b381-2b6a69634984",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Atlas UAV",
+      "Position": "0.000000,0.000000,0.000000",
+      "Rotation": "0.000000,0.000000,0.000000,1.000000",
+      "Scale": "1.000000,1.000000,1.000000",
+      "Tags": "st_remote",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 0,
+      "Components": [
+        {
+          "__type": "Sandbox.Prop",
+          "__guid": "ed83cb47-db23-402b-95e8-203d15500f5e",
+          "__enabled": true,
+          "Flags": 0,
+          "Health": 1000000000.0,
+          "Model": null,
+          "IsStatic": false,
+          "StartAsleep": false
+        },
+        {
+          "__type": "Sandbox.Rigidbody",
+          "__guid": "90371ba4-717f-438e-a80f-5dcc71cbe44e",
+          "__enabled": true,
+          "Flags": 0,
+          "Gravity": true,
+          "MotionEnabled": true,
+          "EnableImpactDamage": false,
+          "MassOverride": 18,
+          "LinearDamping": 0.25,
+          "AngularDamping": 5
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "07862320-33bb-4d08-b776-e659778754ed",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "31.811968,28.860000,25.434516",
+          "Friction": 0.76
+        },
+        {
+          "__type": "StRemoteVehicle",
+          "__guid": "f81ef9a1-9abf-4e9c-a328-2016357ed1b2",
+          "__enabled": true,
+          "Flags": 0,
+          "Kind": 3,
+          "Airframe": {
+            "_type": "gameobject",
+            "go": "47d43618-cf9f-4bac-8294-0d93551ae6f6"
+          },
+          "Rotors": [
+            {
+              "_type": "gameobject",
+              "go": "e8d67d7b-7bc9-4325-be4c-07b537ca0f89"
+            },
+            {
+              "_type": "gameobject",
+              "go": "9b57a942-195d-4945-a167-f01c9d34dab8"
+            },
+            {
+              "_type": "gameobject",
+              "go": "b67fbbab-86d9-446f-833d-8d652e49c7d1"
+            },
+            {
+              "_type": "gameobject",
+              "go": "25ea7628-9fdf-4059-aec7-609ef4d2d0cc"
+            }
+          ],
+          "Stores": [
+            {
+              "_type": "gameobject",
+              "go": "1e3e0012-984e-447d-ae94-39ce612195a8"
+            },
+            {
+              "_type": "gameobject",
+              "go": "9c364556-9906-40b9-819d-1e45c718dbc5"
+            },
+            {
+              "_type": "gameobject",
+              "go": "d11dcce1-e1b1-4be4-9d4f-9ae5d15166ca"
+            }
+          ],
+          "Clearance": 12.71725786759464,
+          "Callsign": "Atlas UAV"
+        }
+      ],
+      "Children": [
+        {
+          "__guid": "47d43618-cf9f-4bac-8294-0d93551ae6f6",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Airframe",
+          "Position": "0.000000,0.000000,0.000000",
+          "Rotation": "0.000000,0.000000,0.000000,1.000000",
+          "Scale": "1.000000,1.000000,1.000000",
+          "Tags": "st_remote",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 0,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "0a5f41ff-ad90-4047-8d44-c58ce5cdffbc",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "models/st_remote/atlas.vmdl"
+            }
+          ],
+          "Children": [
+            {
+              "__guid": "d01e8c66-c6ae-4a26-8be7-4f8425d9aed2",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Motor0",
+              "Position": "15.789316,-15.802957,13.300692",
+              "Rotation": "0.000000,0.000000,0.000000,1.000000",
+              "Scale": "1.000000,1.000000,1.000000",
+              "Tags": "st_remote",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 0,
+              "Components": [],
+              "Children": [
+                {
+                  "__guid": "e8d67d7b-7bc9-4325-be4c-07b537ca0f89",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Blade0",
+                  "Position": "0.000000,0.000000,0.000000",
+                  "Rotation": "0.000000,0.000000,0.000000,1.000000",
+                  "Scale": "2.786439,2.786439,2.786439",
+                  "Tags": "st_remote",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 0,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "4fbe4a6c-4904-462d-95d4-4b90b94cdc72",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "models/st_remote/blade.vmdl"
+                    }
+                  ],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                }
+              ],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "f75c425a-2c7f-4f55-9490-f25434c8896d",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Motor1",
+              "Position": "-15.796383,15.782741,13.300692",
+              "Rotation": "0.000000,0.000000,0.000000,1.000000",
+              "Scale": "1.000000,1.000000,1.000000",
+              "Tags": "st_remote",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 0,
+              "Components": [],
+              "Children": [
+                {
+                  "__guid": "9b57a942-195d-4945-a167-f01c9d34dab8",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Blade1",
+                  "Position": "0.000000,0.000000,0.000000",
+                  "Rotation": "0.000000,0.000000,0.000000,1.000000",
+                  "Scale": "2.786439,2.786439,2.786439",
+                  "Tags": "st_remote",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 0,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "25e9aff3-9665-4b4d-8131-5a28628ff4ac",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "models/st_remote/blade.vmdl"
+                    }
+                  ],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                }
+              ],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "8d90798b-b69e-437c-8751-7ad0f113ca3e",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Motor2",
+              "Position": "15.789316,15.782741,13.300692",
+              "Rotation": "0.000000,0.000000,0.000000,1.000000",
+              "Scale": "1.000000,1.000000,1.000000",
+              "Tags": "st_remote",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 0,
+              "Components": [],
+              "Children": [
+                {
+                  "__guid": "b67fbbab-86d9-446f-833d-8d652e49c7d1",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Blade2",
+                  "Position": "0.000000,0.000000,0.000000",
+                  "Rotation": "0.000000,0.000000,0.000000,1.000000",
+                  "Scale": "2.786439,2.786439,2.786439",
+                  "Tags": "st_remote",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 0,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "ab516cc5-2133-4857-9d59-25fb53fd8837",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "models/st_remote/blade.vmdl"
+                    }
+                  ],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                }
+              ],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "27db2b29-ff6f-4e69-a0f6-46ccdba2cb53",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Motor3",
+              "Position": "-15.796383,-15.802957,13.300692",
+              "Rotation": "0.000000,0.000000,0.000000,1.000000",
+              "Scale": "1.000000,1.000000,1.000000",
+              "Tags": "st_remote",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 0,
+              "Components": [],
+              "Children": [
+                {
+                  "__guid": "25ea7628-9fdf-4059-aec7-609ef4d2d0cc",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Blade3",
+                  "Position": "0.000000,0.000000,0.000000",
+                  "Rotation": "0.000000,0.000000,0.000000,1.000000",
+                  "Scale": "2.786439,2.786439,2.786439",
+                  "Tags": "st_remote",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 0,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "b3b79814-571e-4e40-96d7-3ebe91eb6ce8",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "models/st_remote/blade.vmdl"
+                    }
+                  ],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                }
+              ],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "1e3e0012-984e-447d-ae94-39ce612195a8",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Rack0",
+              "Position": "-3.10000,-4.62000,-1.86000",
+              "Rotation": "0.000000,0.000000,0.000000,1.000000",
+              "Scale": "1.85000,1.85000,1.85000",
+              "Tags": "st_remote",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 0,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "751dbd5a-ad61-4c78-8b81-e4f2d9866a15",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Model": "models/st_remote/pod_heavy.vmdl"
+                }
+              ],
+              "Children": [],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "9c364556-9906-40b9-819d-1e45c718dbc5",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Rack1",
+              "Position": "-3.10000,4.62000,-1.86000",
+              "Rotation": "0.000000,0.000000,0.000000,1.000000",
+              "Scale": "1.85000,1.85000,1.85000",
+              "Tags": "st_remote",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 0,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "3065d46a-52b9-44bd-8fcd-9462ad9d4947",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Model": "models/st_remote/pod_heavy.vmdl"
+                }
+              ],
+              "Children": [],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "d11dcce1-e1b1-4be4-9d4f-9ae5d15166ca",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Rack2",
+              "Position": "-3.10000,0.00000,-1.86000",
+              "Rotation": "0.000000,0.000000,0.000000,1.000000",
+              "Scale": "1.85000,1.85000,1.85000",
+              "Tags": "st_remote",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 0,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "d1dc7d00-6770-4796-a734-97c4d37b0754",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Model": "models/st_remote/pod_heavy.vmdl"
+                }
+              ],
+              "Children": [],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "6180277a-1ae0-4e2a-82bc-3696c4107ef6",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Release carriage",
+              "Position": "0,0,0",
+              "Rotation": "0.000000,0.000000,0.000000,1.000000",
+              "Scale": "1,1,1",
+              "Tags": "st_remote",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 0,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "d65b898a-87ee-47a4-ba22-ea71f73c10ac",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Model": "models/st_remote/rack_atlas.vmdl"
+                }
+              ],
+              "Children": [],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            }
+          ],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        }
+      ],
+      "__properties": {
+        "NetworkInterpolation": true,
+        "TimeScale": 1,
+        "WantsSystemScene": true,
+        "Metadata": {}
+      },
+      "__variables": []
+    },
+    "ResourceVersion": 2,
+    "ShowInMenu": false,
+    "MenuPath": null,
+    "MenuIcon": null,
+    "DontBreakAsTemplate": false,
+    "__references": [],
+    "__version": 0
+  }
+]

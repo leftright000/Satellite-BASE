@@ -1,0 +1,1089 @@
+[
+  {
+    "Prefab": "st_armor/t34.prefab",
+    "Title": "T-34-85 [ST BASE]",
+    "Description": "E - enter / WASD - drive / Space - brake / Mouse - aim / LMB - cannon / RMB - optics / F - shell (default) / 1-3 - seats | Adapted from Soviet T-34/85 medium tank by Basic Hsu (CC BY 4.0) https://sketchfab.com/3d-models/626f280cddf04ff6bb75a586b07d518f | Animated track links from SU-152 by Basic Hsu (CC BY 4.0) https://sketchfab.com/3d-models/f4182e435dd340eab91308c2709cf7e9",
+    "Category": "Satellite Fire Support/Transport/Tanks",
+    "IncludeCode": true,
+    "Developer": false,
+    "__references": [],
+    "__version": 0
+  },
+  {
+    "RootObject": {
+      "__guid": "3959811f-8b3e-4531-9e14-afeba898ee4d",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "T-34-85",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "st_armor",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.Prop",
+          "__guid": "0b304f7d-f138-4797-a976-f7852e50b0c7",
+          "__enabled": true,
+          "Flags": 0,
+          "Health": 1000000000.0,
+          "Model": null,
+          "IsStatic": false,
+          "StartAsleep": false
+        },
+        {
+          "__type": "Sandbox.Rigidbody",
+          "__guid": "66692a11-4b81-44b5-80ed-d872eda28659",
+          "__enabled": true,
+          "Flags": 0,
+          "Gravity": true,
+          "MotionEnabled": true,
+          "EnableImpactDamage": false,
+          "MassOverride": 8500,
+          "Friction": 0.075
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "a453e322-9401-48b2-a673-73f4a745b39e",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,3",
+          "Scale": "214.6,107.88,50",
+          "Friction": 1e-05
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "221e525c-cc67-449b-8665-2b7408b0c0af",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,-47.0242,-22",
+          "Scale": "167.04,18.774,28",
+          "Friction": 1e-05
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "a070d47c-4ca0-43a1-a8c0-4925d8bb9154",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,47.0242,-22",
+          "Scale": "167.04,18.774,28",
+          "Friction": 1e-05
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "1daf4ea7-7e1a-41ff-86e2-5e3e10957b6d",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "16,0,36",
+          "Scale": "89,71,31",
+          "Friction": 1e-05
+        },
+        {
+          "__type": "StTrackedVehicle",
+          "__guid": "cb4020a4-a29e-4873-a799-9d12d3e66e64",
+          "__enabled": true,
+          "Flags": 0,
+          "AllowWeapons": false,
+          "SitPose": 0,
+          "Traverse": {
+            "_type": "gameobject",
+            "go": "12f544b6-db62-4c99-8e4f-c785a223136f"
+          },
+          "Cradle": {
+            "_type": "gameobject",
+            "go": "3c0cbb6a-92ed-4777-827b-39e02bf53f8f"
+          },
+          "Barrel": {
+            "_type": "gameobject",
+            "go": "bfd88273-008e-4d7e-8f15-7ecbe0003a88"
+          },
+          "Muzzle": "140,0,0",
+          "SeatPosition": {
+            "_type": "gameobject",
+            "go": "0ce63f6a-d664-405f-a08e-b6fc4efe0482"
+          },
+          "EyePosition": {
+            "_type": "gameobject",
+            "go": "2e7743ea-b9f5-49dd-8700-e083be0ba6ae"
+          },
+          "ExitPoints": [
+            {
+              "_type": "gameobject",
+              "go": "77d3cbc6-ac16-4b4c-81b7-3c3198af6126"
+            },
+            {
+              "_type": "gameobject",
+              "go": "bd774f73-d288-4d03-8143-76aad611d274"
+            }
+          ],
+          "TooltipTitle": "T-34-85",
+          "TooltipDescription": "Drive / gunner",
+          "TooltipIcon": "shield",
+          "RoadSpeed": 62,
+          "Rpm": 5,
+          "Caliber": 85,
+          "ShellSpeed": 800,
+          "Integrity": 760,
+          "Slew": 26,
+          "Depression": 8,
+          "Elevation": 20,
+          "Steering": 20,
+          "Arc": 180,
+          "Wheels": [
+            {
+              "_type": "gameobject",
+              "go": "a280915f-34cc-457c-9411-0058757d65ec"
+            },
+            {
+              "_type": "gameobject",
+              "go": "3c610cdf-c4ec-48a7-afe4-5586748b1a73"
+            },
+            {
+              "_type": "gameobject",
+              "go": "7db44ea8-99ee-479a-84ed-8aa400bf85b1"
+            },
+            {
+              "_type": "gameobject",
+              "go": "2ab971b9-23e4-46b4-90b4-bfe1a7665d3e"
+            },
+            {
+              "_type": "gameobject",
+              "go": "b759276e-9620-4db5-8a15-44f84a1d197a"
+            },
+            {
+              "_type": "gameobject",
+              "go": "e744bdf9-ac55-4b0a-bd14-4060e9edf875"
+            },
+            {
+              "_type": "gameobject",
+              "go": "092ae69d-2f55-45d8-8929-4c4799f37d4c"
+            },
+            {
+              "_type": "gameobject",
+              "go": "5e23d73f-f8ab-49f1-8824-41ff33d6e79d"
+            },
+            {
+              "_type": "gameobject",
+              "go": "6b8c74d2-89d9-4989-94a3-3ee6aea3d3a9"
+            },
+            {
+              "_type": "gameobject",
+              "go": "9da8b8aa-698b-4140-8f0b-423af924ef7e"
+            },
+            {
+              "_type": "gameobject",
+              "go": "6547d2d5-3143-4eb3-8205-59276b51a2c7"
+            },
+            {
+              "_type": "gameobject",
+              "go": "3ae869b1-2a4a-40e7-b967-67fb5efe90f1"
+            },
+            {
+              "_type": "gameobject",
+              "go": "83d112aa-3b92-4459-ac8f-96ee300ac7df"
+            },
+            {
+              "_type": "gameobject",
+              "go": "1a080816-1cbc-45d4-9270-a456ee751775"
+            }
+          ],
+          "Radii": [
+            9.044,
+            12.398,
+            9.044,
+            12.398,
+            16.752,
+            16.752,
+            16.752,
+            16.752,
+            16.752,
+            16.752,
+            16.752,
+            16.752,
+            16.752,
+            16.752
+          ],
+          "Belts": {
+            "_type": "gameobject",
+            "go": "d880e83a-3a87-4a19-883e-859e612e8238"
+          },
+          "BurnedHull": "st_armor/t34/wreck.vmdl",
+          "TurretBase": "st_armor/t34/basket.vmdl",
+          "Shoe": "st_armor/t34/shoe.vmdl",
+          "PitchLength": 7.589227961864978,
+          "Gauge": 47.0241931957123,
+          "Route": [
+            "-77.5366,0,-35.1619",
+            "-84.634,0,-32.8569",
+            "-91.8498,0,-30.5242",
+            "-99.0295,0,-28.0908",
+            "-106.107,0,-25.6552",
+            "-111.814,0,-21.8639",
+            "-114.814,0,-15.5358",
+            "-114.896,0,-8.427",
+            "-110.13,0,-3.147",
+            "-103.554,0,-0.2949",
+            "-96.2914,0,0.6885",
+            "-88.7566,0,0.6991",
+            "-81.1674,0,0.7116",
+            "-73.5782,0,0.724",
+            "-65.989,0,0.7365",
+            "-58.3997,0,0.7489",
+            "-50.8109,0,0.7614",
+            "-43.2224,0,0.7667",
+            "-35.6334,0,0.7667",
+            "-28.0442,0,0.7667",
+            "-20.455,0,0.7667",
+            "-12.8657,0,0.7667",
+            "-5.2765,0,0.7667",
+            "2.3127,0,0.7667",
+            "9.902,0,0.7667",
+            "17.4912,0,0.7667",
+            "25.0804,0,0.7667",
+            "32.6696,0,0.7667",
+            "40.2586,0,0.7667",
+            "47.8474,0,0.761",
+            "55.4364,0,0.754",
+            "63.0252,0,0.7432",
+            "70.6143,0,0.7295",
+            "78.2035,0,0.7157",
+            "85.7927,0,0.702",
+            "93.3819,0,0.6882",
+            "100.909,0,0.6769",
+            "108.153,0,-0.4326",
+            "113.789,0,-3.7069",
+            "116.019,0,-10.1672",
+            "113.909,0,-16.9214",
+            "107.988,0,-21.0854",
+            "101.465,0,-24.8679",
+            "94.8444,0,-28.5617",
+            "88.2557,0,-32.2193",
+            "81.5547,0,-34.8874",
+            "74.1167,0,-34.8877",
+            "66.5275,0,-34.9023",
+            "58.9383,0,-34.917",
+            "51.349,0,-34.9316",
+            "43.7598,0,-34.9463",
+            "36.1706,0,-34.9609",
+            "28.5814,0,-34.9756",
+            "20.9922,0,-34.9903",
+            "13.403,0,-35.0049",
+            "5.8138,0,-35.0196",
+            "-1.7755,0,-35.0342",
+            "-9.3647,0,-35.0489",
+            "-16.9539,0,-35.0635",
+            "-24.5431,0,-35.0782",
+            "-32.1323,0,-35.0929",
+            "-39.7215,0,-35.1075",
+            "-47.3107,0,-35.1222",
+            "-54.9,0,-35.1368",
+            "-62.4892,0,-35.1515",
+            "-70.0768,0,-35.1661"
+          ]
+        }
+      ],
+      "Children": [
+        {
+          "__guid": "a87464de-31ce-430e-b437-d0154276c41e",
+          "__version": 2,
+          "Name": "Hull",
+          "Flags": 0,
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "fbaeff48-4edf-4ef5-9d0a-7cee56ed0300",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/body.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "d880e83a-3a87-4a19-883e-859e612e8238",
+          "__version": 2,
+          "Name": "Belts",
+          "Flags": 0,
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "c5691776-938c-429b-aef1-a5b616b4ea5b",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/tracks.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "12f544b6-db62-4c99-8e4f-c785a223136f",
+          "__version": 2,
+          "Name": "Traverse",
+          "Flags": 0,
+          "Position": "16,0,23",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "e685b634-ebe9-4fe1-9c50-1f551dfea09c",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/turret.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": [
+            {
+              "__guid": "3c0cbb6a-92ed-4777-827b-39e02bf53f8f",
+              "__version": 2,
+              "Name": "Cradle",
+              "Flags": 0,
+              "Position": "49,-0.6333,17.7111",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": [
+                {
+                  "__guid": "bfd88273-008e-4d7e-8f15-7ecbe0003a88",
+                  "__version": 2,
+                  "Name": "Barrel",
+                  "Flags": 0,
+                  "Position": "0,0,0",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "21df558e-fa0f-493f-9d4d-cb57656b7731",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "st_armor/t34/gun.vmdl",
+                      "Tint": "1,1,1,1",
+                      "BodyGroups": 18446744073709551615
+                    }
+                  ],
+                  "Children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__guid": "a280915f-34cc-457c-9411-0058757d65ec",
+          "__version": 2,
+          "Name": "wheel0",
+          "Flags": 0,
+          "Position": "105.603,40.9981,-9.9392",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "8c9a7018-30a6-4421-8f17-f63837a66201",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/wheel0.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "3c610cdf-c4ec-48a7-afe4-5586748b1a73",
+          "__version": 2,
+          "Name": "wheel1",
+          "Flags": 0,
+          "Position": "-101.266,43.5313,-13.658",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "55da4adb-5813-4f4e-88b6-8eed398ae866",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/wheel1.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "7db44ea8-99ee-479a-84ed-8aa400bf85b1",
+          "__version": 2,
+          "Name": "wheel2",
+          "Flags": 0,
+          "Position": "105.603,-42.2742,-9.9392",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "b88d9063-98bf-47ff-8458-fab10bbf5242",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/wheel2.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "2ab971b9-23e4-46b4-90b4-bfe1a7665d3e",
+          "__version": 2,
+          "Name": "wheel3",
+          "Flags": 0,
+          "Position": "-101.266,-44.8075,-13.658",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "6cb03c91-22a7-4e56-b29b-44f945c04a9d",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/wheel3.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "b759276e-9620-4db5-8a15-44f84a1d197a",
+          "__version": 2,
+          "Name": "wheel4",
+          "Flags": 0,
+          "Position": "78.0149,48.3615,-17.1548",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "4769a804-fd36-42aa-bef2-200aa90ecc00",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/wheel4.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "e744bdf9-ac55-4b0a-bd14-4060e9edf875",
+          "__version": 2,
+          "Name": "wheel5",
+          "Flags": 0,
+          "Position": "-72.2678,48.3615,-17.1548",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "fa61eb10-faa4-431b-b6b9-87a631c16e4a",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/wheel5.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "092ae69d-2f55-45d8-8929-4c4799f37d4c",
+          "__version": 2,
+          "Name": "wheel6",
+          "Flags": 0,
+          "Position": "-37.7972,48.3615,-17.1548",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "36ed190c-e7bd-44cc-abac-00aa43897729",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/wheel6.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "5e23d73f-f8ab-49f1-8824-41ff33d6e79d",
+          "__version": 2,
+          "Name": "wheel7",
+          "Flags": 0,
+          "Position": "-1.7339,48.3615,-17.1548",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "e53fb548-9ac5-442f-96e1-038dd69fd8f5",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/wheel7.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "6b8c74d2-89d9-4989-94a3-3ee6aea3d3a9",
+          "__version": 2,
+          "Name": "wheel8",
+          "Flags": 0,
+          "Position": "37.2873,48.3615,-17.1548",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "061a41b2-b0d8-423d-a9cc-f6a19abfe97a",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/wheel8.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "9da8b8aa-698b-4140-8f0b-423af924ef7e",
+          "__version": 2,
+          "Name": "wheel9",
+          "Flags": 0,
+          "Position": "78.0149,-49.6376,-17.1548",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "18935000-4865-4f56-a1d3-8cbd7675f245",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/wheel9.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "6547d2d5-3143-4eb3-8205-59276b51a2c7",
+          "__version": 2,
+          "Name": "wheel10",
+          "Flags": 0,
+          "Position": "37.2873,-49.6376,-17.1548",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "a7bb4c74-3ca7-48c3-9426-3ba35adf224d",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/wheel10.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "3ae869b1-2a4a-40e7-b967-67fb5efe90f1",
+          "__version": 2,
+          "Name": "wheel11",
+          "Flags": 0,
+          "Position": "-1.7339,-49.6376,-17.1548",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "89b55545-a973-4524-82fd-6d7989b7c8da",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/wheel11.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "83d112aa-3b92-4459-ac8f-96ee300ac7df",
+          "__version": 2,
+          "Name": "wheel12",
+          "Flags": 0,
+          "Position": "-37.7972,-49.6376,-17.1548",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "f98f7bbc-9f69-4498-876c-ff10fef96d92",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/wheel12.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "1a080816-1cbc-45d4-9270-a456ee751775",
+          "__version": 2,
+          "Name": "wheel13",
+          "Flags": 0,
+          "Position": "-72.2678,-49.6376,-17.1548",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "7f8801d4-735d-40ac-84e2-d18f169fbae3",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "st_armor/t34/wheel13.vmdl",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "0ce63f6a-d664-405f-a08e-b6fc4efe0482",
+          "__version": 2,
+          "Name": "Operator",
+          "Flags": 0,
+          "Position": "4,0,-21",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": []
+        },
+        {
+          "__guid": "2e7743ea-b9f5-49dd-8700-e083be0ba6ae",
+          "__version": 2,
+          "Name": "Eye",
+          "Flags": 0,
+          "Position": "0,0,85",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": []
+        },
+        {
+          "__guid": "77d3cbc6-ac16-4b4c-81b7-3c3198af6126",
+          "__version": 2,
+          "Name": "Exit-1",
+          "Flags": 0,
+          "Position": "0,-100,-31",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": []
+        },
+        {
+          "__guid": "bd774f73-d288-4d03-8143-76aad611d274",
+          "__version": 2,
+          "Name": "Exit1",
+          "Flags": 0,
+          "Position": "0,100,-31",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": []
+        },
+        {
+          "__guid": "bf8d969a-bb12-492e-9049-f6a72657c5cc",
+          "__version": 2,
+          "Name": "Crew 2",
+          "Flags": 0,
+          "Position": "-25,21,-24",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "StTrackedSeat",
+              "__guid": "7af49125-71db-48dd-ad34-f3d22edb204d",
+              "__enabled": true,
+              "Flags": 0,
+              "Number": 2,
+              "SeatPosition": {
+                "_type": "gameobject",
+                "go": "a91c0320-081a-432a-a788-e0c56ea42042"
+              },
+              "EyePosition": {
+                "_type": "gameobject",
+                "go": "5f580634-eb36-448d-ba70-588c1a0b5ad4"
+              },
+              "ExitPoints": [
+                {
+                  "_type": "gameobject",
+                  "go": "77d3cbc6-ac16-4b4c-81b7-3c3198af6126"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "bd774f73-d288-4d03-8143-76aad611d274"
+                }
+              ],
+              "AllowWeapons": false,
+              "SitPose": 0,
+              "TooltipTitle": "T-34-85",
+              "TooltipDescription": "Machine gun",
+              "YawRange": "-180,180",
+              "PitchRange": "-75,70"
+            },
+            {
+              "__type": "SatelliteCrewGun",
+              "__guid": "92caf382-cca1-4588-bb27-d6644ae85be6",
+              "__enabled": true,
+              "Flags": 0,
+              "Vehicle": {
+                "_type": "gameobject",
+                "go": "3959811f-8b3e-4531-9e14-afeba898ee4d"
+              },
+              "Mount": "16,15,71",
+              "Arc": 180,
+              "Armor": true
+            }
+          ],
+          "Children": [
+            {
+              "__guid": "a91c0320-081a-432a-a788-e0c56ea42042",
+              "__version": 2,
+              "Name": "Seat 2",
+              "Flags": 0,
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            },
+            {
+              "__guid": "5f580634-eb36-448d-ba70-588c1a0b5ad4",
+              "__version": 2,
+              "Name": "View 2",
+              "Flags": 0,
+              "Position": "25,-21,112",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            }
+          ]
+        },
+        {
+          "__guid": "460a1fea-c1c0-4ec1-95ab-58e45e09ac55",
+          "__version": 2,
+          "Name": "Crew 3",
+          "Flags": 0,
+          "Position": "-25,-21,-24",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "StTrackedSeat",
+              "__guid": "e21569fe-5bd1-48f3-8a6e-cd485d255948",
+              "__enabled": true,
+              "Flags": 0,
+              "Number": 3,
+              "SeatPosition": {
+                "_type": "gameobject",
+                "go": "3b808899-aeb6-4098-a03f-3e224cb75225"
+              },
+              "EyePosition": {
+                "_type": "gameobject",
+                "go": "835759ba-5c99-49b9-9277-41a07e08540c"
+              },
+              "ExitPoints": [
+                {
+                  "_type": "gameobject",
+                  "go": "77d3cbc6-ac16-4b4c-81b7-3c3198af6126"
+                },
+                {
+                  "_type": "gameobject",
+                  "go": "bd774f73-d288-4d03-8143-76aad611d274"
+                }
+              ],
+              "AllowWeapons": false,
+              "SitPose": 0,
+              "TooltipTitle": "T-34-85",
+              "TooltipDescription": "Ride",
+              "YawRange": "-180,180",
+              "PitchRange": "-75,70"
+            }
+          ],
+          "Children": [
+            {
+              "__guid": "3b808899-aeb6-4098-a03f-3e224cb75225",
+              "__version": 2,
+              "Name": "Seat 3",
+              "Flags": 0,
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            },
+            {
+              "__guid": "835759ba-5c99-49b9-9277-41a07e08540c",
+              "__version": 2,
+              "Name": "View 3",
+              "Flags": 0,
+              "Position": "-26,21,111",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            }
+          ]
+        }
+      ],
+      "__properties": {
+        "NetworkInterpolation": true,
+        "TimeScale": 1,
+        "WantsSystemScene": true,
+        "Metadata": {}
+      },
+      "__variables": []
+    },
+    "ResourceVersion": 2,
+    "ShowInMenu": false,
+    "DontBreakAsTemplate": false,
+    "__references": [],
+    "__version": 2
+  }
+]

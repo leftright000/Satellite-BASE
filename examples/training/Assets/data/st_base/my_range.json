@@ -1,0 +1,7 @@
+{
+  "Api": "1.0",
+  "Id": "my_range",
+  "Name": "Training Mortar [ST BASE]",
+  "Author": "Studio",
+  "Card.demo_mortar": "my_range/demo_mortar.sent"
+}

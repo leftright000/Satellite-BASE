@@ -1,0 +1,635 @@
+[
+  {
+    "Prefab": "entity/satellite_ground_dshk.prefab",
+    "Title": "DShK",
+    "Description": "Look at the mount and press Use (default E) to operate / Mouse - aim / LMB - fire / RMB - sights / R - reload / Physgun - rotate base",
+    "Category": "Satellite Fire Support/Ground Weapons/Machine Guns",
+    "IncludeCode": true,
+    "Developer": false,
+    "__references": [],
+    "__version": 0
+  },
+  {
+    "RootObject": {
+      "__guid": "b52ee796-d8f6-430a-98f0-0834cf2f78a0",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "DShK",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "satellite_ground",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.Prop",
+          "__guid": "166b4c58-a174-4810-a78e-d60dabc1b238",
+          "__enabled": true,
+          "Flags": 0,
+          "Health": 1000000000.0,
+          "Model": null,
+          "IsStatic": false,
+          "StartAsleep": false
+        },
+        {
+          "__type": "SatelliteGroundWeapon",
+          "__guid": "ccc3a3ef-56a2-4219-928a-e1a1816ce9d1",
+          "__enabled": true,
+          "Flags": 0,
+          "Kind": 0,
+          "AllowWeapons": false,
+          "SitPose": 0,
+          "Traverse": {
+            "_type": "gameobject",
+            "go": "d76aff19-50e7-4b3e-a6af-93b5072255b8"
+          },
+          "Cradle": {
+            "_type": "gameobject",
+            "go": "ba22c87c-6027-42e1-b8ab-3979c2b59d87"
+          },
+          "Muzzle": "39,-0.1,2.4",
+          "Sight": "-26,-2.16,11.82",
+          "SeatPosition": {
+            "_type": "gameobject",
+            "go": "9e7f22c1-9701-4e39-b3bd-2b657ccd11e2"
+          },
+          "EyePosition": {
+            "_type": "gameobject",
+            "go": "e30b0e9b-c20a-4a25-93e2-a339326bd23a"
+          },
+          "ExitPoints": [
+            {
+              "_type": "gameobject",
+              "go": "46e381b1-c01f-4e3e-a936-63cfd381e60d"
+            },
+            {
+              "_type": "gameobject",
+              "go": "67a11796-f14e-4d1b-8785-76ffcfbe9ff9"
+            }
+          ],
+          "TooltipTitle": "DShK",
+          "TooltipDescription": "Operate weapon",
+          "TooltipIcon": "gps_fixed",
+          "Bolt": {
+            "_type": "gameobject",
+            "go": "4853f7a3-c732-4f83-ac3c-cb6d8cc5d18e"
+          }
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "242c0659-f12e-4551-97e5-bab567eb233e",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "-1.0,0.0,-12.0",
+          "Scale": "13.0,11.0,15.0",
+          "Friction": 0.97
+        },
+        {
+          "__type": "Sandbox.Rigidbody",
+          "__guid": "1b4e7763-3d4d-439d-9d63-3326d2ad44f1",
+          "__enabled": true,
+          "Flags": 0,
+          "Gravity": true,
+          "MotionEnabled": false,
+          "EnableImpactDamage": false,
+          "MassOverride": 95
+        }
+      ],
+      "Children": [
+        {
+          "__guid": "d76aff19-50e7-4b3e-a6af-93b5072255b8",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Traverse",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": [
+            {
+              "__guid": "ba22c87c-6027-42e1-b8ab-3979c2b59d87",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Cradle",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.BoxCollider",
+                  "__guid": "686e389c-4ea9-4ff5-8c5b-8ea19caa96eb",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Center": "-9.0,0.0,1.8",
+                  "Scale": "34.0,8.0,9.0",
+                  "Friction": 0.97
+                },
+                {
+                  "__type": "Sandbox.BoxCollider",
+                  "__guid": "22e55d12-1450-4b83-8913-bc66ab2a6f13",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Center": "-10.0,10.0,1.0",
+                  "Scale": "8.0,13.0,10.0",
+                  "Friction": 0.97
+                },
+                {
+                  "__type": "Sandbox.BoxCollider",
+                  "__guid": "2875aa9f-ee8a-47bb-b385-909bec133631",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Center": "23.5,0.0,2.4",
+                  "Scale": "31.0,4.0,4.0",
+                  "Friction": 0.97
+                }
+              ],
+              "Children": [
+                {
+                  "__guid": "e30b0e9b-c20a-4a25-93e2-a339326bd23a",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Sight",
+                  "Position": "-26,-2.16,11.82",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                },
+                {
+                  "__guid": "4853f7a3-c732-4f83-ac3c-cb6d8cc5d18e",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "bolt_main",
+                  "Position": "0,0,0",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "c11d3682-35fc-4a55-8217-0841652da0ae",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "models/satellite_support/ground/dshk/bolt_main.vmdl"
+                    }
+                  ],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                },
+                {
+                  "__guid": "0452a969-0925-4fbf-a30f-1e76317ff742",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "gun_ammo",
+                  "Position": "0,0,0",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "2c4b5710-0530-4973-923e-3afc940b9c0e",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "models/satellite_support/ground/dshk/gun_ammo.vmdl"
+                    }
+                  ],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                },
+                {
+                  "__guid": "a5448e08-19f3-46ae-ab1e-fde36a02078c",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "gun_main",
+                  "Position": "0,0,0",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "9d835393-25d0-47cc-b520-4423d70bd570",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "models/satellite_support/ground/dshk/gun_main.vmdl"
+                    }
+                  ],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                },
+                {
+                  "__guid": "dc3a97ca-8c3e-4937-9e14-8721c4482ceb",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "gun_mount",
+                  "Position": "0,0,0",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "7a9fee0b-a280-407f-98c3-b33a3629ec6b",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "models/satellite_support/ground/dshk/gun_mount.vmdl"
+                    }
+                  ],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                },
+                {
+                  "__guid": "79d1e969-54d3-4435-8776-7bbbd2972c2d",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "gun_sight",
+                  "Position": "0,0,0",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "fe56f39d-a427-45ae-a581-970a2c89b704",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Model": "models/satellite_support/ground/dshk/gun_sight.vmdl"
+                    }
+                  ],
+                  "Children": [],
+                  "__properties": {
+                    "NetworkInterpolation": true,
+                    "TimeScale": 1,
+                    "WantsSystemScene": true,
+                    "Metadata": {}
+                  },
+                  "__variables": []
+                }
+              ],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "9e7f22c1-9701-4e39-b3bd-2b657ccd11e2",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Operator",
+              "Position": "-43,0,-47.8",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": [],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            },
+            {
+              "__guid": "9386be7f-8b27-4081-86ab-f62f4537b356",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "yaw_mount",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ModelRenderer",
+                  "__guid": "355897fd-d9ab-4cf4-81ec-d87429a874c8",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Model": "models/satellite_support/ground/dshk/yaw_mount.vmdl"
+                }
+              ],
+              "Children": [],
+              "__properties": {
+                "NetworkInterpolation": true,
+                "TimeScale": 1,
+                "WantsSystemScene": true,
+                "Metadata": {}
+              },
+              "__variables": []
+            }
+          ],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        },
+        {
+          "__guid": "46e381b1-c01f-4e3e-a936-63cfd381e60d",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Exit0",
+          "Position": "-32,-50.0,-41.8",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": [],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        },
+        {
+          "__guid": "67a11796-f14e-4d1b-8785-76ffcfbe9ff9",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Exit1",
+          "Position": "-32,50.0,-41.8",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": [],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        },
+        {
+          "__guid": "e3867db7-6d72-40dd-a4d2-a5ae0246b872",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "base_mount",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "10907e50-b466-4fce-89c6-5b4c1df7c1ea",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "models/satellite_support/ground/dshk/base_mount.vmdl"
+            }
+          ],
+          "Children": [],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        },
+        {
+          "__guid": "e1a3575a-c939-403c-b47c-93dc08589f54",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Hull Leg0",
+          "Position": "-12.5,0.0,-28.0",
+          "Rotation": "-0.4980607,0.0,0.8671422,0.0",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.BoxCollider",
+              "__guid": "8d7bb2ef-88c7-4413-afcb-450a92df4635",
+              "__enabled": true,
+              "Flags": 0,
+              "Center": "0.0,0.0,0.0",
+              "Scale": "41.677332,4.6,4.6",
+              "Friction": 0.97
+            }
+          ],
+          "Children": [],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        },
+        {
+          "__guid": "4cbecc7d-5853-40de-8d1e-f0aac5b9ce8f",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Hull Leg1",
+          "Position": "6.0,10.5,-27.5",
+          "Rotation": "-0.1979372,0.3996518,0.3972395,0.8020599",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.BoxCollider",
+              "__guid": "9e02f568-6005-4e47-90e8-fe459bb39895",
+              "__enabled": true,
+              "Flags": 0,
+              "Center": "0.0,0.0,0.0",
+              "Scale": "43.8406204,4.6,4.6",
+              "Friction": 0.97
+            }
+          ],
+          "Children": [],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        },
+        {
+          "__guid": "c056e6d4-5f1e-4660-8b78-6213b5b06499",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Hull Leg2",
+          "Position": "6.0,-10.5,-27.5",
+          "Rotation": "0.1979372,0.3996518,-0.3972395,0.8020599",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.BoxCollider",
+              "__guid": "e855817d-d568-41f8-9d7a-0342ae7cc38a",
+              "__enabled": true,
+              "Flags": 0,
+              "Center": "0.0,0.0,0.0",
+              "Scale": "43.8406204,4.6,4.6",
+              "Friction": 0.97
+            }
+          ],
+          "Children": [],
+          "__properties": {
+            "NetworkInterpolation": true,
+            "TimeScale": 1,
+            "WantsSystemScene": true,
+            "Metadata": {}
+          },
+          "__variables": []
+        }
+      ],
+      "__properties": {
+        "NetworkInterpolation": true,
+        "TimeScale": 1,
+        "WantsSystemScene": true,
+        "Metadata": {}
+      },
+      "__variables": []
+    },
+    "ResourceVersion": 2,
+    "ShowInMenu": false,
+    "DontBreakAsTemplate": false,
+    "__references": [],
+    "__version": 2
+  }
+]
