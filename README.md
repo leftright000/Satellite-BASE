@@ -1,31 +1,34 @@
-[![Satellite BASE](docs/media/banner.jpg)](https://leftright000.github.io/Satellite-BASE/)
+# Satellite BASE
 
-# Satellite BASE for s&box
+Scripts and authoring tools for the [s&box Sandbox addon](https://steamcommunity.com/sharedfiles/filedetails/?id=3859170002).
 
-Fly six aircraft, deploy ten ground weapons or call in support from a live drone feed. The same controllers power independent Workshop packs.
-
-**[Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859170002) · [Player guide](https://leftright000.github.io/Satellite-BASE/) · [Build a pack](https://leftright000.github.io/Satellite-BASE/#studio) · [Report a bug](https://steamcommunity.com/workshop/filedetails/discussion/3859170002/613216824214028521/) · [Discord](https://discord.gg/T9UDtucRT)**
+[Player guide](https://leftright000.github.io/Satellite-BASE/) · [Create a pack](https://leftright000.github.io/Satellite-BASE/#studio) · [Report a bug](https://steamcommunity.com/workshop/filedetails/discussion/3859170002/613216824214028521/)
 
 ## Play
 
-Enable Satellite BASE in **Sandbox** and open **Q → Satellite BASE**. Only the base is needed for the equipment in the [field guide](https://leftright000.github.io/Satellite-BASE/#gear). [Optional packs](https://leftright000.github.io/Satellite-BASE/#packs) add their own models and cards.
+Enable Satellite BASE in Sandbox and open **Q → Satellite BASE**. The [six expansion packs](https://leftright000.github.io/Satellite-BASE/#packs) are optional. Install the Workshop item for game models, sounds and materials.
 
-## Build a first item
+## Create a pack
 
-[Download Content Studio 1.0](https://leftright000.github.io/Satellite-BASE/ST-BASE-Content-Studio-1.0.zip) or use the [studio](studio/) folder with Python 3.10+ and Tk. Run these commands from the repository root in a fresh checkout.
+[Download Content Studio](https://leftright000.github.io/Satellite-BASE/ST-BASE-Content-Studio-1.0.zip) or run `python studio/st_sdk.py gui` from the repository root with Python 3.10+ and Tk.
 
-~~~sh
+To generate and validate a sample project from the command line, run the following in a fresh checkout.
+
+```sh
 python studio/st_sdk.py create mortar ./my_range --pack my_range --item demo_mortar --title "Training Mortar" --author Studio --set ServiceTime=4.5
 python studio/st_sdk.py check ./my_range
-~~~
+```
 
-Compare your output with [the example project](examples/training/). Choose your own IDs before publishing. Open its .sbproj in the s&box editor and test with Satellite BASE mounted in Sandbox.
+Open the generated `.sbproj` in the s&box editor and test with Satellite BASE enabled. Choose unique pack and item IDs before publishing. Ship your assets in a separate addon and list Satellite BASE under Required Items.
 
-* [Studio manual](studio/README.md) · [Руководство на русском](studio/STUDIO_RU.md)
-* [Card and catalog discovery](scripts/stcontent.csx) · [Spawn menu](scripts/satelliteequipmentpage.csx)
-* [Flight](scripts/aircraft/aircraftcontroller.csx) · [Ground weapons](scripts/satellitegroundweapon.csx) · [Tracked vehicles](scripts/sttrackedvehicle.csx) · [Drones](scripts/stremotevehicle.csx)
-* [Drone camera](scripts/satellitemapsystem.csx) · [Support calls](scripts/satellitestrikesystem.csx) · [Bomb effects](scripts/satellitebombdisplay.csx)
+[Studio manual](studio/README.md) · [На русском](studio/STUDIO_RU.md) · [Example project](examples/training/)
 
-## Scope and credits
+## Source
 
-The scripts directory mirrors the Breen scripts from Workshop item 3859170002. Install the Workshop item for game assets and runtime components. Keep the base controllers in one place. A content pack should ship its own resources and reference Satellite BASE. Third-party assets retain their individual terms. [Credits](docs/credits.md).
+The [Breen scripts](scripts/) mirror the base Workshop release.
+
+- [Content discovery](scripts/stcontent.csx) and [spawn menu](scripts/satelliteequipmentpage.csx)
+- [Aircraft](scripts/aircraft/aircraftcontroller.csx), [tanks](scripts/sttrackedvehicle.csx) and [drones](scripts/stremotevehicle.csx)
+- [Ground weapons](scripts/satellitegroundweapon.csx), [support calls](scripts/satellitestrikesystem.csx) and [bomb effects](scripts/satellitebombdisplay.csx)
+
+Third-party assets retain their original licenses. [Base credits](docs/credits.md) · [Pack credits](docs/pack-credits.md)

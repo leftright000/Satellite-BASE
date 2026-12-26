@@ -1,71 +1,245 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Satellite BASE • Field guide</title>
-<meta name="description" content="Controls, equipment, flight, troubleshooting and a guide to making independent Satellite BASE addons for s&box.">
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Satellite BASE — Guide</title>
+<meta name="description" content="Controls, equipment, optional packs and Content Studio for Satellite BASE in s&box Sandbox.">
 <style>
-*{box-sizing:border-box}html{scroll-padding-top:32px;background:#0b0f13;color:#e3e8ec;font:16px/1.56 system-ui,sans-serif;--line:#283239;--dim:#a2afb9;--red:#ff545a}body{margin:0 auto;width:min(1100px,93%)}a{color:#e6edf2;text-underline-offset:4px;text-decoration-color:#758692}a:hover,a:focus-visible,nav a.active{color:var(--red)}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{border-bottom:1px solid var(--line);padding:21px 0;margin-bottom:32px}header strong{font:italic 1000 23px/1 Arial;letter-spacing:-1px}header span{color:#ff373d}header a,footer a{font-size:14px;font-weight:600;text-decoration:none}.layout{display:grid;grid-template-columns:224px minmax(0,1fr);gap:5%}aside{align-self:start;position:sticky;top:24px}input{font:inherit;background:#141a20;border:1px solid #394550;color:white;border-radius:6px;padding:8px 11px;width:100%;margin-bottom:16px}nav a{display:block;color:var(--dim);text-decoration:none;padding:7px 0}nav a b{font:12px monospace;margin-right:12px;opacity:.72}main{max-width:790px}section{padding:10px 0 34px;border-bottom:1px solid var(--line);margin:0 0 31px}img{width:100%;display:block;border-radius:5px}h1,h2,h3{line-height:1.16;letter-spacing:-.03em;color:#fff;text-wrap:balance}h1{font-size:clamp(34px,5vw,53px);margin:14px 0}h2{font-size:30px;margin:6px 0 18px}h3{margin:26px 0 8px}p,li,dd{color:#bbc6cf}li{margin:9px 0}ol,ul{padding-left:22px}strong,dt{color:#f4f7f8}p{margin:10px 0 16px}.label{margin-top:24px;color:var(--red);font:700 12px monospace;letter-spacing:1.8px;text-transform:uppercase}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}kbd,code,pre{font:14px/1.6 Consolas,monospace;color:#e7edf1;background:#151e26;padding:2px 6px;border-radius:4px;overflow-wrap:anywhere}kbd{border:1px solid #42505d;border-bottom-width:2px;white-space:nowrap}pre{padding:16px 18px;border-left:3px solid #ed4046;white-space:pre-wrap}dl{display:grid;grid-template-columns:35% 65%}dt,dd{border-bottom:1px solid var(--line);margin:0;padding:12px 0}dt{padding-right:10px}small{display:block;color:var(--dim);font-size:14px;margin-top:3px}.pack a{border:1px solid var(--line);padding:14px;border-radius:6px;text-decoration:none;background:#10171e}.pack a:hover{border-color:var(--red)}button,.cta{cursor:pointer;display:inline-block;font:600 14px/1.4 system-ui;background:#ec333b;color:white;padding:11px 16px;border:0;border-radius:5px;text-decoration:none}button{background:#242d36;color:#d0dbe1}.cta:hover{background:#bd1d25;color:white}details{border-top:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:600}footer{padding:0 0 40px;color:var(--dim)}[hidden]{display:none!important}
-@media(max-width:800px){.layout{display:block}aside{position:static}header{margin-bottom:14px}nav{display:flex;flex-wrap:wrap;gap:2px 14px;margin-bottom:18px}nav a{font-size:14px;padding:2px 0}nav a b{display:none}header strong{font-size:20px}input{margin-bottom:10px}.row{gap:10px}dl{grid-template-columns:39% 61%}dt,dd{font-size:14px}section{margin-bottom:18px}h2{font-size:26px}}
-@media(max-width:520px){.pair{grid-template-columns:1fr}.row{font-size:13px}header a{font-size:13px}}
+:root{color-scheme:light dark;--paper:#fdfdfc;--ink:#191a1c;--text:#36383b;--muted:#666970;--rule:#e4e4e3;--soft:#f4f4f2;--link:#195985;--active:#d32631;--focus:#2b7ebe}
+@media(prefers-color-scheme:dark){:root{--paper:#161719;--ink:#f7f7f7;--text:#d5d6d9;--muted:#a3a6ae;--rule:#303134;--soft:#202125;--link:#8fc5e8;--active:#ff646b;--focus:#88bddd}}
+*{box-sizing:border-box}
+html{scroll-padding-top:22px}
+body{margin:0;background:var(--paper);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+header{border-bottom:1px solid var(--rule)}
+.bar,.wrap{width:min(1060px,91%);margin:auto}
+.bar,.brand,.links,.search{display:flex;align-items:center}
+.bar{height:65px;justify-content:space-between}
+.brand{font-weight:650;font-size:17px;letter-spacing:-.4px;gap:10px;color:var(--ink)}
+.brand svg{height:26px;width:33px;fill:var(--ink)}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+.links{gap:26px;font-size:14px}
+.links a,nav a{color:var(--muted)}
+.links a:hover,nav a:hover{color:var(--ink)}
+.wrap{display:grid;grid-template-columns:212px minmax(0,690px);gap:clamp(54px,8.5vw,110px);padding:46px 0 70px}
+aside{align-self:start;position:sticky;top:24px;max-height:calc(100vh - 40px);overflow:auto;padding:3px 4px 12px}
+.search{position:relative;margin:0 0 26px;display:none}
+.enhanced .search{display:flex}
+.search svg{position:absolute;width:16px;left:11px;stroke:var(--muted)}
+input{padding:8px 11px 8px 34px;border:1px solid var(--rule);border-radius:5px;width:100%;font:inherit;font-size:14px;background:var(--paper);color:var(--ink)}
+input::placeholder{color:var(--muted)}
+.search kbd{position:absolute;right:9px;min-width:18px;text-align:center;padding:0 3px;color:var(--muted);font:12px/18px Consolas,monospace;border:1px solid var(--rule);border-radius:3px}
+input:focus+kbd,input:not(:placeholder-shown)+kbd{display:none}
+nav{font-size:14px}
+nav strong{display:block;color:var(--ink);font-weight:600;margin:21px 0 6px}
+nav strong:first-child{margin-top:0}
+nav a{position:relative;padding:4px 0 4px 13px;display:block;line-height:1.55;border-left:1px solid var(--rule)}
+nav a[aria-current]{color:var(--ink);font-weight:600;border-left:2px solid var(--active);padding-left:12px}
+main{min-width:0;overflow-wrap:anywhere}
+section{margin-bottom:40px}
+h1,h2,h3,summary,b,strong,dt{color:var(--ink)}
+h1,h2{font-size:32px;line-height:1.22;letter-spacing:-1px;margin:0 0 19px;font-weight:650}
+h3{font-size:19px;line-height:1.32;letter-spacing:-.35px;margin:31px 0 12px;font-weight:600}
+b,strong,dt{font-weight:600}
+h1:focus,h2:focus{outline:none}
+p{margin:0 0 18px}
+ol,ul{padding-left:1.45em;margin:12px 0 22px}
+li{margin:8px 0;padding-left:.2em}
+li::marker{font-variant-numeric:tabular-nums;color:var(--muted)}
+.enhanced main section:target{scroll-margin-top:180px}
+.path{font-size:14px;color:var(--muted);margin:-8px 0 24px}
+dl{display:grid;grid-template-columns:minmax(114px,29%) minmax(0,1fr);margin:14px 0 24px}
+dt,dd{font-size:15px;margin:0;padding:11px 0;border-bottom:1px solid var(--rule)}
+dt{padding-right:14px}dt:first-of-type,dd:first-of-type{border-top:1px solid var(--rule)}
+dt a{color:var(--link)}
+kbd,code,pre{font:14px/1.55 Consolas,Menlo,monospace;background:var(--soft);border-radius:3px;padding:2px 5px;color:var(--ink)}
+pre{white-space:pre-wrap;padding:16px}
+details{border-bottom:1px solid var(--rule);padding:15px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:12px 0 3px}
+footer{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;font-size:14px;margin-top:30px}
+footer a{color:var(--muted)}
+footer a:last-child{margin-left:auto}
+#toggle{display:none}
+[hidden]{display:none!important}
+#results a{display:block;padding:14px 0;border-bottom:1px solid var(--rule);font-weight:600}
+#results span{display:block;overflow-wrap:anywhere;color:var(--muted);font-size:14px;font-weight:400}
+@media(max-width:780px){
+.bar,.wrap{width:min(91%,690px)}.bar{height:56px}.brand{font-size:16px;gap:7px}.brand svg{width:26px}.links{gap:15px;font-size:13px}
+.wrap{display:block;padding-top:21px}aside{position:static;max-height:none;overflow:visible;padding:0;margin:0 0 25px}
+.enhanced aside{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center}.search{margin:0}.search kbd{display:none}
+.enhanced #toggle{display:block;background:none;padding:7px 3px;border:0;color:var(--text);font:inherit;font-size:14px}
+.enhanced nav{grid-column:1/-1}.enhanced nav:not(.open){display:none}
+nav a{padding-top:7px;padding-bottom:7px}h1,h2{font-size:28px}body{font-size:15.5px}
+dt,dd{font-size:14px}dl{grid-template-columns:34% 1fr}
+}
+@media(max-width:500px){.links a:last-child{display:none}.links{gap:12px}dt{padding-right:10px}}
 </style></head>
-<body><header><strong>ST <span>BASE</span></strong><div class="row"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859170002">Steam Workshop ↗</a><a href="https://github.com/leftright000/Satellite-BASE">GitHub ↗</a><a href="https://steamcommunity.com/workshop/filedetails/discussion/3859170002/613216824214028521/">Report a bug ↗</a></div></header>
-<div class="layout"><aside><input type="search" aria-label="Search the guide" placeholder="Find a topic…"><nav aria-label="Field guide"></nav></aside>
-<main><p id="empty" hidden>No matches. Try “flight”, “gear” or “pack”.</p>
-<section id="start" data-title="First session">
-<img src="media/banner.jpg" width="630" height="176" style="height:auto" alt="ST BASE jet banking above Solmarea">
-<div class="label">s&amp;box   /   Sandbox</div><h1>Satellite BASE field guide</h1>
-<p>Subscribe to <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859170002">Satellite BASE</a>, enable it in <strong>Sandbox</strong> and load a map with room to fly. Open <kbd>Q</kbd> and select <strong>Satellite BASE</strong>. You can play with the base alone.</p>
-<div class="pair" id="reels"><img src="media/air.gif" alt="A jet cockpit, recon launch, thermal camera and aircraft formation"><img src="media/ground.gif" alt="Ground mounts, rocket launch and bomb effects"></div>
-<div class="row"><a class="cta" href="#flight">Fly an aircraft ↓</a><a href="#studio">Make your own pack ↓</a><button type="button" id="motion">Hide clips</button></div>
+<body>
+<header><div class="bar">
+<a class="brand" href="#start"><svg viewBox="0 0 44 32" aria-hidden="true"><path d="M22 4c1.7 0 2.8 2.5 3.6 6.7L30 12l2-11 1.6 1-1 11 11 3.6v2.1l-11.2-.5-2.7 6.4h-5.3L22 30l-2.4-5.4h-5.3l-2.7-6.4L.4 18.7v-2.1l11-3.6-1-11L12 1l2 11 4.4-1.3C19.2 6.5 20.3 4 22 4ZM14 18l1.9 4.2h3l-1.3-4.1Zm16 0-3.6.1-1.3 4.1h3Z" fill-rule="evenodd"/></svg>Satellite BASE</a>
+<div class="links"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859170002">Workshop</a><a href="https://github.com/leftright000/Satellite-BASE">GitHub</a><a href="https://steamcommunity.com/workshop/filedetails/discussion/3859170002/613216824214028521/">Report a bug</a></div>
+</div></header>
+<div class="wrap"><aside>
+<label class="search"><svg viewBox="0 0 20 20" fill="none" stroke-width="1.7" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg><input id="query" type="search" aria-label="Search the guide" placeholder="Search the guide" autocomplete="off"><kbd>/</kbd></label>
+<button id="toggle" aria-controls="topics" aria-expanded="false">Contents ▾</button>
+<nav id="topics" aria-label="Guide">
+<strong>Player guide</strong>
+<a href="#start">Getting started</a><a href="#gear">Air support &amp; gear</a><a href="#flight">Flight controls</a><a href="#ground">Ground weapons</a><a href="#ordnance">Bombs &amp; rockets</a>
+<strong>Expansions</strong><a href="#packs">All packs</a><a href="#pack-tank">Tank</a><a href="#pack-helicopters">Helicopters</a><a href="#pack-drones-fpv">Drones &amp; FPV</a><a href="#pack-bombs">Bombs</a><a href="#pack-field-artillery">Field Artillery</a><a href="#pack-machine-guns">Machine Guns</a>
+<strong>Resources</strong>
+<a href="#studio">Create a pack</a><a href="#help">Troubleshooting</a>
+</nav></aside>
+<main id="main">
+<div id="results" hidden><h2>Search results</h2><p aria-live="polite"></p><div></div></div>
+<section id="start">
+<h1>Getting started</h1>
+<p>Subscribe to <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859170002">Satellite BASE</a>, then enable it in <strong>Sandbox</strong> and load a map. Press <kbd>Q</kbd> and choose <strong>Satellite BASE</strong> in the spawn menu.</p>
+<p>Six aircraft, ten ground weapons and the support laptop come with the base. You don’t need any extra packs to get started.</p>
+<h3>In the spawn menu</h3>
+<dl>
+<dt><a href="#gear">Equipment</a></dt><dd>Launch the relay and call support from the laptop. Find the respirator and PILA under Gear.</dd>
+<dt><a href="#flight">Air</a></dt><dd>Spawn an aircraft. Press <kbd>E</kbd> by the cockpit to board and <kbd>R</kbd> to start the engine.</dd>
+<dt><a href="#ground">Ground Weapons</a></dt><dd>Place a gun or mortar on level ground. Press <kbd>E</kbd> to take control.</dd>
+<dt><a href="#ordnance">Bombs</a></dt><dd>Open Equipment → Bombs for physical shells, rockets and bombs.</dd>
+<dt>AI Opponents</dt><dd>Spawn a hostile vehicle for a solo match. Choose a vehicle under Air to pilot it yourself.</dd>
+<dt>Ordnance</dt><dd>Expand this section to change controls, adjust explosion graphics or refresh installed content.</dd>
+</dl>
+<p>For tanks, remote aircraft and more equipment, see <a href="#packs">optional packs</a>.</p>
 </section>
-<section id="gear" data-title="Air support"><div class="label">Equipment / Gear</div><h2>Call support from the laptop</h2>
+<section id="gear"><h2>Air support &amp; gear</h2><p class="path">Q → Satellite BASE → Equipment → Gear</p>
 <ol><li>Place a <strong>Survey Wing Relay</strong> outdoors. Stand near the launcher and press <kbd>E</kbd>. Allow about eight seconds for launch.</li>
-<li>Equip the <strong>Support Laptop</strong> and press <kbd>RMB</kbd>. Drag the feed to pan, scroll to zoom, and switch between thermal and color views.</li>
-<li>Click the surface with <kbd>LMB</kbd> to mark it. The mark follows that point as the camera moves. Press <kbd>RMB</kbd> to open the support wheel and choose artillery, rockets, a helicopter, a bomber or a chemical strike.</li>
-<li>Keep the target clear of overhead cover. Aircraft need time to reach the drop area. Press <kbd>Esc</kbd> to close the laptop.</li></ol>
-<h3>Field gear</h3><p>Equip the <strong>field respirator</strong> and click <kbd>LMB</kbd> to put it on or take it off. For the <strong>PILA</strong>, hold <kbd>RMB</kbd> and keep an aircraft inside the circle until you hear the lock tone. Click <kbd>LMB</kbd> to fire.</p></section>
-<section id="flight" data-title="Aircraft & controls"><div class="label">Q menu / Air</div><h2>Take off and switch seats</h2>
-<p>Pick a Su-35, Rafale, F/A-18F, Tu-95M, Ka-52 or Ka-27M. Stand by the cockpit, press <kbd>E</kbd> and start the engine with <kbd>R</kbd>. Let it spool up.</p>
-<p><strong>Planes</strong> need a runway. Hold W to accelerate, then move the mouse up to raise the nose. <strong>Helicopters</strong> climb with W once the rotors are up to speed. Toggle hover assist with H in Arcade or Realistic.</p>
-<dl><dt>W / S</dt><dd>Increase or reduce throttle. Climb or descend in a helicopter.</dd><dt>A / D · Z / C</dt><dd>Roll and yaw respectively.</dd><dt>Ctrl · Shift</dt><dd>Hold Ctrl for jet afterburner at the cost of extra fuel. Hold Shift to level out.</dd><dt>Space · G</dt><dd>Toggle retractable gear or operate a supported door.</dd><dt>F · LMB</dt><dd>Cycle weapons and fire the selected one.</dd><dt>V · Alt</dt><dd>Switch between cockpit and chase view. Hold Alt to look around.</dd><dt>B · X</dt><dd>Change seat or exit. Seat availability depends on the aircraft.</dd></dl>
-<p>These are the default bindings. Open <strong>Ordnance → Flight controls</strong> to change keys, sensitivity and difficulty. For a solo fight, use <strong>AI Opponents → Hostile vehicles</strong> and leave space around the spawn.</p></section>
-<section id="ground" data-title="Ground weapons"><div class="label">Ground weapons</div><h2>Operate a mount</h2>
-<p>Place it on firm ground with room to traverse. Approach on foot, press <kbd>E</kbd> and aim with the mouse or WASD. Hold <kbd>Shift</kbd> for small corrections, <kbd>RMB</kbd> for the sight, <kbd>LMB</kbd> to fire and <kbd>R</kbd> to reload.</p>
-<dl><dt>Machine Guns</dt><dd>Browning M2, DShK and the AGS-17 grenade launcher.</dd><dt>Mortars</dt><dd>Mortar and Light Mortar. Watch the projected landing area as you adjust elevation.</dd><dt>Artillery</dt><dd>D-30 howitzer. Turn the whole mount if a target lies beyond its traverse.</dd><dt>Anti-Aircraft</dt><dd>Twin AA Gun, Oerlikon 20 mm, Flakvierling 38 and Flak 88.</dd></dl></section>
-<section id="ordnance" data-title="Bombs & effects"><div class="label">Equipment / Bombs</div><h2>Six physical items</h2>
-<p>The artillery shell, gas canister, M-01 air-dropped bomb, M-05 napalm bomb and atomic bomb react to impact. Use the physics gun to lift and release them in open space. A short drop may leave an item intact. Press <kbd>E</kbd> on the mounted support rocket to launch it.</p>
-<p>Open <strong>Ordnance → Explosion graphics</strong> to adjust effect quality. The separate <a href="#packs">Bombs pack</a> adds twelve more effects.</p></section>
-<section id="packs" data-title="Optional packs"><div class="label">Workshop</div><h2>Add more equipment</h2>
-<p>Subscribe to a pack and the main base. Enable both in Sandbox. Click any pack below to open its Workshop page.</p>
-<div class="pair pack"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861550886"><strong>Tank ↗</strong><small>Eight tracked vehicles, crew positions and AI opponents.</small></a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861187157"><strong>Helicopters ↗</strong><small>Apache, Huey and Black Hawk, with two hostile variants.</small></a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3862442741"><strong>DRONES & FPV ↗</strong><small>Three FPV drones and three UAVs with remote cameras.</small></a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3862855548"><strong>Bombs ↗</strong><small>Twelve effects including gravity, EMP and cryo.</small></a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861187562"><strong>Field Artillery ↗</strong><small>Five towed guns, from the ZiS-3 to the BL 8-inch.</small></a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861188621"><strong>Machine Guns ↗</strong><small>Maxim, Vickers, Browning M1919A4 and PKM.</small></a></div></section>
-<section id="studio" data-title="Create a pack"><div class="label">For creators / Content Studio 1.0</div><h2>Publish an independent addon</h2>
-<p>Start with one working card, then swap in your own model. Satellite BASE discovers mounted Sandbox cards and their prefabs. Keep the shared controllers in the main addon.</p>
-<div class="row"><a class="cta" href="ST-BASE-Content-Studio-1.0.zip">Download Studio · ZIP</a><a href="https://github.com/leftright000/Satellite-BASE/tree/main/examples/training">Example files ↗</a><a href="https://github.com/leftright000/Satellite-BASE/blob/main/studio/STUDIO_RU.md">На русском ↗</a></div>
-<h3>1. Create your first item</h3>
-<p>Install Python 3.10+ with Tk. Extract the ZIP and open <strong>Content Studio.cmd</strong>. Choose a new directory outside any existing Assets folder, an author, a unique lowercase pack ID and an item ID. Choose Mortar and press <strong>Create item</strong>.</p>
-<p>For the same example from a terminal in the extracted folder, run these two commands.</p>
+<li>Equip the <strong>Support Laptop</strong> and right-click to open the feed. Drag to pan and scroll to zoom. Switch between thermal and color views as needed.</li>
+<li>Click the ground to mark a point. Right-click to open the support wheel and choose artillery, rockets, a helicopter, a bomber or a chemical strike.</li>
+<li>Give aircraft time to arrive. Press <kbd>Esc</kbd> to close the laptop.</li></ol>
+<p><a href="#help">No picture or no strike?</a></p>
+<h3>Field gear</h3>
+<dl><dt>Respirator</dt><dd>Equip the mask. Left-click to put it on or take it off.</dd><dt>PILA</dt><dd>Hold the right mouse button and keep an aircraft inside the circle until you hear the lock tone. Left-click to fire.</dd></dl>
+</section>
+<section id="flight"><h2>Flight controls</h2><p class="path">Q → Satellite BASE → Air</p>
+<p>Stand by the cockpit and press <kbd>E</kbd> to board. Press <kbd>R</kbd> to start the engine and wait for it to spin up.</p>
+<p><strong>Planes.</strong> Give the Su-35, Rafale, F/A-18F or Tu-95M a clear runway. Hold W to accelerate. Move the mouse up to raise the nose at takeoff speed.</p>
+<p><strong>Helicopters.</strong> Hold W to climb once the rotors are at speed. The Ka-52 and Ka-27M both support hover assist in Arcade and Realistic modes.</p>
+<h3>Default bindings</h3>
+<dl><dt>W / S</dt><dd>Increase or reduce throttle. Climb or descend in a helicopter.</dd><dt>A / D</dt><dd>Roll left or right.</dd><dt>Z / C</dt><dd>Turn the nose left or right.</dd><dt>Ctrl</dt><dd>Hold for jet afterburner. This uses more fuel.</dd><dt>Shift</dt><dd>Hold to level the aircraft.</dd><dt>H</dt><dd>Toggle helicopter hover assist.</dd><dt>Space</dt><dd>Toggle retractable landing gear. The Ka-27M has fixed gear.</dd><dt>G</dt><dd>Open or close a supported door.</dd><dt>F / LMB</dt><dd>Cycle weapons and fire the selected one.</dd><dt>V / Alt</dt><dd>Switch views or hold Alt to look around.</dd><dt>B / X</dt><dd>Change seat or exit.</dd></dl>
+<p>To change bindings, sensitivity or difficulty, open <strong>Ordnance → Flight controls</strong>.</p>
+</section>
+<section id="ground"><h2>Ground weapons</h2><p class="path">Q → Satellite BASE → Ground Weapons</p>
+<p>Position the mount with the physics gun. Press E to operate it, aim with the mouse or WASD and hold Shift for fine adjustments. Hold RMB for sights, use LMB to fire and R to reload.</p>
+<dl><dt>Machine Guns</dt><dd>Browning M2, DShK and the AGS-17 grenade launcher.</dd><dt>Mortars</dt><dd>Mortar and Light Mortar. Watch the projected landing area as you adjust elevation.</dd><dt>Artillery</dt><dd>D-30 Howitzer. Turn the whole mount when the target is outside its arc.</dd><dt>Anti-Aircraft</dt><dd>Twin AA Gun, Oerlikon 20 mm, Flakvierling 38 and Flak 88.</dd></dl>
+<p>See also <a href="#pack-machine-guns">Machine Guns</a> and <a href="#pack-field-artillery">Field Artillery</a>.</p>
+</section>
+<section id="ordnance"><h2>Bombs &amp; rockets</h2><p class="path">Q → Satellite BASE → Equipment → Bombs</p>
+<p>The base includes an artillery shell, a gas canister, the M-01 air-dropped bomb, the M-05 napalm bomb, an atomic bomb and a support rocket.</p>
+<p>Lift an item with the physics gun and release it from height in open space. A short drop can leave it intact. To launch the rocket, press <kbd>E</kbd> on its stand.</p>
+<p>Change effect quality under <strong>Ordnance → Explosion graphics</strong>. The <a href="#pack-bombs">Bombs pack</a> adds twelve more effects.</p></section>
+<section id="packs"><h2>Optional packs</h2>
+<p>Subscribe to a pack in the Workshop and enable it alongside <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859170002">Satellite BASE</a>. Each pack works independently of the others.</p>
+<dl><dt><a href="#pack-tank">Tank</a></dt><dd>Eight vehicles with crew seats and AI opponents. <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861550886">Workshop</a></dd><dt><a href="#pack-helicopters">Helicopters</a></dt><dd>Apache, Huey and Black Hawk. <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861187157">Workshop</a></dd><dt><a href="#pack-drones-fpv">Drones &amp; FPV</a></dt><dd>Three FPV drones and three UAVs. <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3862442741">Workshop</a></dd><dt><a href="#pack-bombs">Bombs</a></dt><dd>Twelve effects including gravity, EMP and cryo. <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3862855548">Workshop</a></dd><dt><a href="#pack-field-artillery">Field Artillery</a></dt><dd>Five guns, from the PaK 40 to the BL 8-inch. <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861187562">Workshop</a></dd><dt><a href="#pack-machine-guns">Machine Guns</a></dt><dd>Maxim, Vickers, Browning M1919A4 and PKM. <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861188621">Workshop</a></dd></dl>
+<p><a href="#help">Missing a pack from the spawn menu?</a></p></section>
+<section id="pack-tank" data-group="Optional packs"><h2>Tank</h2>
+<p class="path">Q → Satellite BASE → Tanks → All models</p>
+<p>Drive and fire from the same seat, or bring a crew. Each of the eight vehicles also has an AI version.</p><ul><li>Modern tanks — M1A1 Abrams, T-90S and Leopard 2A6. Try canister, guided and airburst rounds respectively.</li><li>WWII vehicles — T-34-85, Tiger II, Churchill, Cromwell and the SU-152. Turn the hull to aim the SU-152 beyond its gun arc.</li><li>Crew — use 1–3 to switch seats. A second player can cover you with the machine gun.</li></ul>
+<p>Press E to enter. Drive with WASD, hold RMB for optics and fire with LMB. Press F to change rounds and start a reload.</p><dl><dt>W / S</dt><dd>Drive forward or reverse.</dd><dt>A / D</dt><dd>Steer or pivot on the spot.</dd><dt>Space</dt><dd>Brake.</dd><dt>1 / 2 / 3</dt><dd>Switch crew stations.</dd><dt>RMB / LMB</dt><dd>Hold for the gun sight, then fire. The second marker in chase view follows the barrel.</dd><dt>F</dt><dd>Cycle shells. Changing the round starts a reload.</dd><dt>E</dt><dd>Enter or leave the vehicle.</dd></dl><p>For a solo match, choose <strong>AI Opponents → Hostile vehicles</strong>. Use the standard entries to drive or fly yourself.</p><p>Change the shell key, field of view and sensitivity under <strong>Ordnance → Tank controls</strong>.</p>
+<p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861550886">Steam Workshop</a> · <a href="https://github.com/leftright000/Satellite-BASE/blob/main/docs/pack-credits.md#tank">Credits</a></p></section>
+<section id="pack-helicopters" data-group="Optional packs"><h2>Helicopters</h2>
+<p class="path">Q → Satellite BASE → Air → Helicopters</p>
+<p>Fly three helicopters with separate cockpits, animated rotors and crew seats.</p><ul><li>AH-64D Apache — share the cockpit with a gunner.</li><li>UH-1D Huey — pick up passengers in an unarmed transport.</li><li>UH-60 Black Hawk — open the sliding doors and bring your crew aboard.</li></ul>
+<p>Press E to board and R to start the engine. Let the rotors spin up, then hold W to climb. For a solo fight, find the Apache or Black Hawk under AI Opponents.</p><dl><dt>E / R</dt><dd>Board and start the engine.</dd><dt>W / S</dt><dd>Climb or descend.</dd><dt>H</dt><dd>Toggle hover assist in Arcade or Realistic mode.</dd><dt>G</dt><dd>Operate a door where fitted.</dd><dt>B / X</dt><dd>Switch seats or leave.</dd></dl><p>For a solo match, choose <strong>AI Opponents → Hostile vehicles</strong>. Use the standard entries to drive or fly yourself.</p>
+<p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861187157">Steam Workshop</a> · <a href="https://github.com/leftright000/Satellite-BASE/blob/main/docs/pack-credits.md#helicopters">Credits</a></p></section>
+<section id="pack-drones-fpv" data-group="Optional packs"><h2>Drones &amp; FPV</h2>
+<p class="path">Q → Satellite BASE → Drones → FPV or UAV</p>
+<p>Fly through the onboard camera while your character stays on the ground. Find cover before you connect.</p><ul><li>FPV — fly the single-use Dart, carry two light drops with Kite or lay three smoke screens with Orbit.</li><li>UAV — choose the Swift flying wing, three heavy drops with Atlas or four light drops with Tern.</li><li>Camera — hold RMB to zoom. Press N to switch between monochrome and color.</li></ul>
+<p>Press E beside a drone to connect. Steer with WASD and the mouse. LMB drops the payload or toggles arming on Dart and Swift.</p><dl><dt>E</dt><dd>Connect or disconnect. Your character stays where you connected.</dd><dt>WASD / Mouse</dt><dd>Move and steer.</dd><dt>Space / Ctrl</dt><dd>Climb or descend.</dd><dt>Shift / X</dt><dd>Boost or brake.</dd><dt>R</dt><dd>Switch flight modes.</dd><dt>RMB / N</dt><dd>Hold to zoom or tap N to switch between color and monochrome.</dd><dt>LMB</dt><dd>Release one payload. On Dart and Swift, toggle the contact fuse.</dd></dl>
+<p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3862442741">Steam Workshop</a> · <a href="https://github.com/leftright000/Satellite-BASE/blob/main/docs/pack-credits.md#drones-fpv">Credits</a></p></section>
+<section id="pack-bombs" data-group="Optional packs"><h2>Bombs</h2>
+<p class="path">Q → Satellite BASE → Equipment → Bombs</p>
+<p>Pull a vehicle into a gravity well, freeze it in place or send it flying with a pressure wave. Twelve new bombs share the base spawn menu.</p><ul><li>Light — Flash, Smoke Screen, Illumination, Impulse and Fragmentation.</li><li>Medium — EMP, Gravity and Cluster.</li><li>Heavy — Seismic, Overpressure, Cryo and Arc Storm.</li></ul>
+<p>Lift a bomb with the physics gun and release it from height. Try Cryo on a napalm fire, or use EMP to disable a nearby gun.</p><dl><dt>Flash</dt><dd>Blinds exposed players looking toward the burst.</dd><dt>Smoke Screen</dt><dd>Blocks sight with a drifting cloud.</dd><dt>Illumination</dt><dd>Lights the ground under a falling flare.</dd><dt>Impulse</dt><dd>Pushes loose objects away.</dd><dt>Fragmentation</dt><dd>Scatters fragments. Solid cover stops them.</dd><dt>EMP</dt><dd>Temporarily disables exposed ST weapons and relays.</dd><dt>Gravity</dt><dd>Draws objects inward, with a stronger pull near the center.</dd><dt>Cluster</dt><dd>Scatters delayed bursts across the ground.</dd><dt>Seismic</dt><dd>Shakes the map in three pulses.</dd><dt>Overpressure</dt><dd>Ignites an expanding cloud after a short delay.</dd><dt>Cryo</dt><dd>Freezes exposed targets and puts out nearby napalm fires.</dd><dt>Arc Storm</dt><dd>Strikes the area with repeated electrical discharges.</dd></dl>
+<p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3862855548">Steam Workshop</a> · <a href="https://github.com/leftright000/Satellite-BASE/blob/main/docs/pack-credits.md#bombs">Credits</a></p></section>
+<section id="pack-field-artillery" data-group="Optional packs"><h2>Field Artillery</h2>
+<p class="path">Q → Satellite BASE → Ground Weapons → Artillery</p>
+<p>Place five towed guns with the physics gun. Watch the barrel recoil and the breech cycle between shots.</p><ul><li>Direct fire — PaK 40 and ZiS-3.</li><li>Heavy guns — Heavy Field Gun 1917, BL 8-inch Mk V and 155 mm Field Howitzer.</li><li>Aiming — hold Shift for fine adjustments. Turn the carriage if the target is outside the gun’s arc.</li></ul>
+<p>Press E to operate the gun. Hold RMB for sights, fire with LMB and press R to reload.</p><dl><dt>Mouse / WASD</dt><dd>Turn or elevate the gun within its arc.</dd><dt>Shift</dt><dd>Hold for fine adjustments.</dd><dt>RMB / LMB</dt><dd>Look through the sight or fire.</dd><dt>R</dt><dd>Reload.</dd><dt>E</dt><dd>Take control or let go.</dd></dl>
+<p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861187562">Steam Workshop</a> · <a href="https://github.com/leftright000/Satellite-BASE/blob/main/docs/pack-credits.md#field-artillery">Credits</a></p></section>
+<section id="pack-machine-guns" data-group="Optional packs"><h2>Machine Guns</h2>
+<p class="path">Q → Satellite BASE → Ground Weapons → Machine Guns</p>
+<p>Four belt-fed machine guns with individual firing sounds, moving feeds and reload animations.</p><ul><li>Wheeled mount — position the Maxim with the physics gun.</li><li>Tripods — choose the Vickers Mk I, Browning M1919A4 or PKM.</li><li>Reloading — follow the belt as rounds feed in and cases eject. Press R to reload.</li></ul>
+<p>Press E to take control. Hold RMB to use the sights, Shift to make small corrections and LMB to fire.</p><dl><dt>Mouse / WASD</dt><dd>Turn the mount or adjust elevation.</dd><dt>Shift</dt><dd>Hold for finer aim.</dd><dt>RMB</dt><dd>Look down the sights.</dd><dt>LMB</dt><dd>Hold to fire a burst.</dd><dt>R</dt><dd>Reload.</dd><dt>E</dt><dd>Take control or let go.</dd></dl>
+<p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861188621">Steam Workshop</a> · <a href="https://github.com/leftright000/Satellite-BASE/blob/main/docs/pack-credits.md#machine-guns">Credits</a></p></section>
+<section id="studio"><h2>Create a pack</h2>
+<p>Content Studio creates a separate s&amp;box project for your items. Satellite BASE reads its cards and prefabs when Sandbox mounts the pack.</p>
+<p><a href="ST-BASE-Content-Studio-1.0.zip">Download Content Studio 1.0</a> · <a href="https://github.com/leftright000/Satellite-BASE/tree/main/examples/training">Example project</a> · <a href="https://github.com/leftright000/Satellite-BASE/blob/main/studio/STUDIO_RU.md">На русском</a></p>
+<h3>Create your first item</h3>
+<p>Install Python 3.10 or later with Tk. Extract the ZIP and open <strong>Content Studio.cmd</strong>. Choose a new folder outside any existing Assets folder, an author, a unique lowercase pack ID and an item ID. Select Mortar and press <strong>Create item</strong>.</p>
+<details><summary>Use the command line instead</summary><p>Run these commands from the extracted folder.</p>
 <pre>python st_sdk.py create mortar ./my_range --pack my_range --item demo_mortar --title "Training Mortar" --author Studio --set ServiceTime=4.5
-python st_sdk.py check ./my_range</pre>
-<h3>2. Connect your art</h3>
-<p>Open the generated <code>.sbproj</code>. The <code>.sent</code> card defines the title, category and prefab path. The <code>.prefab</code> holds components, collision and moving parts. Put your models and materials under <code>Assets/my_range/</code> and use <strong>Assign .vmdl</strong> on the relevant renderer. Check the scale, pivots, collision and seat positions before replacing the next part.</p>
-<p>Keep the catalog under <code>Assets/data/st_base/</code> in the project resources. Use your own IDs. The tracked and drone templates reference art from Tank and DRONES &amp; FPV respectively. Keep the corresponding dependency until you replace every linked asset.</p>
-<h3>3. Test and publish</h3>
-<p>Run <strong>Validate pack</strong>, compile in s&amp;box and mount your addon alongside the base in Sandbox. Check the Q menu, spawn your card, test the controls, remove the item and spawn it again. Test once more with only the required addons enabled.</p>
-<p>Publish your project separately and add <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859170002">Satellite BASE</a> to Required Items. Include dependencies, author credits and asset licenses. See the <a href="https://github.com/leftright000/Satellite-BASE/tree/main/studio">full Studio manual</a> and <a href="https://github.com/leftright000/Satellite-BASE/tree/main/scripts">runtime scripts</a>.</p></section>
-<section id="help" data-title="Troubleshooting"><div class="label">Support</div><h2>When something goes wrong</h2>
-<details open><summary>My pack is missing from Q</summary><p>Enable both Workshop items, then open <strong>Ordnance → Content diagnostics → Refresh mounted content</strong>. Check for duplicate IDs, missing assets and the first script error. Restart Sandbox after a script update.</p></details>
-<details><summary>I cannot enter a vehicle</summary><p>Pick a player vehicle outside AI Opponents. Check your Use binding, find an empty seat and try on foot next to the cockpit. If it persists, try a clean session with the required items enabled and note any difference.</p></details>
-<details><summary>The laptop has no picture or the strike never arrives</summary><p>Check that the relay finished launching and that the map has loaded. Try a visible outdoor surface. If it repeats, include the map link, strike type, console messages and whether you were the host.</p></details>
-<p><a href="https://steamcommunity.com/workshop/filedetails/discussion/3859170002/613216824214028521/">Report a bug on Steam</a> · <a href="https://discord.gg/T9UDtucRT">Discord</a> · <a href="https://github.com/leftright000/Satellite-BASE/blob/main/docs/credits.md">Credits</a></p></section></main></div>
-<footer><span>Satellite BASE / Sandbox</span><a href="#start">Back to top ↑</a></footer>
+python st_sdk.py check ./my_range</pre></details>
+<h3>Connect your models</h3>
+<p>Open the generated <code>.sbproj</code>. The <code>.sent</code> card defines the title, category and prefab path. The <code>.prefab</code> holds components, collision and moving parts. Put your models and materials under <code>Assets/my_range/</code> and use <strong>Assign .vmdl</strong> on the renderer. Check scale, pivots, collision and seats.</p>
+<p>Keep the catalog under <code>Assets/data/st_base/</code>. The tracked vehicle and drone templates use assets from <a href="#pack-tank">Tank</a> and <a href="#pack-drones-fpv">Drones &amp; FPV</a>. Keep those dependencies until you replace every linked asset.</p>
+<h3>Test and publish</h3>
+<p>Run <strong>Validate pack</strong>, compile in s&amp;box and mount your addon alongside the base in Sandbox. Open Q, spawn your card, test the controls, remove the item and spawn it again. Repeat with only the required addons enabled.</p>
+<p>Publish the new project separately. Add Satellite BASE to Required Items. Include other dependencies, author credits and asset licenses.</p>
+<p><a href="https://github.com/leftright000/Satellite-BASE/tree/main/studio">Studio manual</a> · <a href="https://github.com/leftright000/Satellite-BASE/tree/main/scripts">Runtime scripts</a></p></section>
+<section id="help"><h2>Troubleshooting</h2>
+<details open><summary>A pack is missing from Q</summary><p>Enable the pack and Satellite BASE. In the Q menu, expand <strong>Ordnance → Content diagnostics</strong> and select <strong>Refresh mounted content</strong>. Check for duplicate IDs, missing assets and the first script error. Restart Sandbox after a script update.</p></details>
+<details open><summary>I can’t enter a vehicle</summary><p>Choose a player vehicle outside AI Opponents. Check your Use binding, find an empty seat and try on foot next to the cockpit. If it persists, try a clean session with only the required items enabled.</p></details>
+<details open><summary>The laptop has no picture or the strike never arrives</summary><p>Check that the map has loaded and the Survey Wing Relay finished launching. Mark a visible outdoor surface with no roof overhead. If it repeats, include the map link, strike type and whether you were the host.</p></details>
+<h3>Report a bug</h3>
+<p>Include the item name, map, active packs, steps to reproduce and the first console error. Remove personal information from logs.</p>
+</section>
+<footer><a href="https://github.com/leftright000/Satellite-BASE/blob/main/docs/credits.md">Base credits</a><a href="https://steamcommunity.com/workshop/filedetails/discussion/3859170002/613216824214028521/">Report a bug</a><a href="https://discord.gg/T9UDtucRT">Discord</a></footer>
+</main></div>
 <script>
-const groups=[...document.querySelectorAll('section')],nav=document.querySelector('nav'),q=document.querySelector('input'),empty=document.querySelector('#empty')
-groups.forEach((s,i)=>{const a=document.createElement('a');a.href='#'+s.id;a.innerHTML='<b>0'+(i+1)+'</b>'+s.dataset.title;nav.append(a)})
-function filter(){let n=0;groups.forEach((s,i)=>{s.hidden=!(s.dataset.title+' '+s.textContent).toLowerCase().includes(q.value.toLowerCase().trim());nav.children[i].hidden=s.hidden;if(!s.hidden)n++});empty.hidden=n!==0}
-q.oninput=filter
-document.addEventListener('click',e=>{if(e.target.closest('a[href^="#"]')){q.value='';filter()}})
-function highlight(){const s=groups.filter(s=>!s.hidden&&s.getBoundingClientRect().top<170).pop()||groups.find(s=>!s.hidden);groups.forEach((g,i)=>nav.children[i].classList.toggle('active',g===s))}
-addEventListener('scroll',highlight,{passive:true});highlight()
-const motion=document.querySelector('#motion'),reels=document.querySelector('#reels')
-function pause(){reels.hidden=!reels.hidden;motion.textContent=reels.hidden?'Show clips':'Hide clips'}
-motion.textContent='Hide clips';motion.onclick=pause;if(matchMedia('(prefers-reduced-motion: reduce)').matches)pause()
+const $=s=>document.querySelector(s), topics=[...document.querySelectorAll('main section')], menu=$('#topics'), toggle=$('#toggle'), query=$('#query'), results=$('#results')
+const getTopic=()=>topics.find(t=>'#'+t.id===location.hash)||topics[0]
+const index=topics.map(t=>[t,t.querySelector('h1,h2').textContent,[...t.querySelectorAll('p,li,dt,dd,summary,pre')].map(e=>e.textContent).join(' ')])
+function closeMenu(){menu.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='Contents ▾'}
+function show(focus=false){
+ const active=getTopic()
+ query.value='';results.hidden=true;closeMenu()
+ for (const t of topics) t.hidden=t!==active
+ for(const a of menu.querySelectorAll('a')) a.toggleAttribute('aria-current',a.hash==='#'+active.id)
+ menu.querySelector('[aria-current]').setAttribute('aria-current','page')
+ const heading=active.querySelector('h1,h2')
+ document.title=heading.textContent+' · Satellite BASE'
+ if(focus){heading.tabIndex=-1;heading.focus({preventScroll:true});window.scrollTo(0,0)}
+}
+function search(){
+ const term=query.value.trim().toLowerCase()
+ if(!term){show();return}
+ closeMenu()
+ const list=results.querySelector('div')
+ list.replaceChildren();results.hidden=false
+ for(const t of topics)t.hidden=true
+ for(const a of menu.querySelectorAll('a'))a.removeAttribute('aria-current')
+ for(const [section,name,body] of index){
+  const pos=body.toLowerCase().indexOf(term)
+  if(pos<0&&!name.toLowerCase().includes(term))continue
+  const a=document.createElement('a'),line=document.createElement('span')
+  a.href='#'+section.id;a.textContent=name
+  const start=Math.max(0,pos-34)
+  line.textContent=(start?'…':'')+body.slice(start,start+135)+(body.length>start+135?'…':'')
+  a.append(line);list.append(a)
+ }
+ const n=list.childElementCount
+ results.querySelector('p').textContent=n?(n===1?'1 topic':n+' topics'):'No matches. Try “gear”, “flight” or “drone”.'
+ window.scrollTo(0,0)
+}
+document.documentElement.classList.add('enhanced')
+toggle.onclick=()=>{if(menu.classList.contains('open'))return closeMenu();menu.classList.add('open');toggle.setAttribute('aria-expanded','true');toggle.textContent='Close ×'}
+query.oninput=search
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){show();query.blur()}
+ if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&document.activeElement!==query){e.preventDefault();query.focus()}
+ if(e.key==='Enter'&&document.activeElement===query&&!results.hidden)results.querySelector('a')?.click()
+})
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash&&!e.ctrlKey&&!e.metaKey){e.preventDefault();show(true)}})
+addEventListener('hashchange',()=>show(true))
+addEventListener('pageshow',e=>{
+ if(!query.value)show()
+ if(!e.persisted&&location.hash)requestAnimationFrame(()=>window.scrollTo(0,0))
+})
+show()
 </script></body></html>
